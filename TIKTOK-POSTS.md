@@ -534,3 +534,15 @@ Next oldest: Kybalion, astral projection (2026-11-08), then onward.
 |---|---|---|---|
 | aura-reading-cleansing-for-beginners.md | "Aura colors are the vocabulary, not the skill." | posted 2026-11-28 | motion-geometry+voice |
 | candle-magic-for-beginners.md | "No candle in the right color? White stands in for any." | posted 2026-11-28 | motion-geometry |
+
+## Daily round 2026-11-29 (repeats, oldest TikTok first: 2026-11-08)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). Motion videos (sacred geometry + real product
+photos) with the Clarity music bed; the Kybalion video also carries an ElevenLabs voiceover (voice "Dallin", 152 credits, 12.5 s).
+No TikTok sound added, Now / Everyone, AI label off. Both listed once in TikTok Studio's content list.
+Next oldest: Kabbalah, manipulation tactics (2026-11-09), then onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| hermetic-principles-the-kybalion.md | "The Kybalion says opposites differ only by degree." | posted 2026-11-29 | motion-geometry+voice |
+| astral-projection-getting-started.md | "Read Monroe's 1971 out-of-body book as a record, not proof." | posted 2026-11-29 | motion-geometry |

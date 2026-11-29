@@ -510,3 +510,15 @@ published" and appear on instagram.com/stories/offbahr/ with their link stickers
 | moon-phases-lunar-rituals-for-beginners.md | posted 2026-11-28 | "Your birthday moon, exact" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: gift ideas, pendulum boards (2026-11-07), then the 2026-11-08 round onward.
+
+## Daily round 2026-11-29 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner with "story has been
+published"; instagram.com/stories/offbahr/ shows 5 segments, matching today's 5 Stories.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| gift-ideas-tarot-astrology-human-design.md | posted 2026-11-29 | "Gifts by where they are" | still (motion last frame) |
+| pendulum-boards-mats-charts.md | posted 2026-11-29 | "Hang them, untangled" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: Human Design, Kabbalah (2026-11-08), then the 2026-11-09 round onward.

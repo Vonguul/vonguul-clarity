@@ -548,3 +548,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | aura-reading-cleansing-for-beginners.md | posted 2026-11-28 (linked, `?src=instagram`), fresh angle: colors are only the vocabulary; guides teach the seeing as practice (soft focus, dim light, plain background); nothing can measure an aura, reflection not proof | Spirituality |
 
 Every listed Clarity article has at least one Threads post. Next oldest: candle magic, I Ching (2026-11-08), then the 2026-11-09 round onward.
+
+## Daily round 2026-11-29 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| candle-magic-for-beginners.md | posted 2026-11-29 (linked, `?src=instagram`), fresh angle: before any color chart it's an open flame; snuffer instead of blowing, heatproof holder, never unattended; colors are traditional associations | Spirituality |
+| i-ching-for-beginners.md | posted 2026-11-29 (linked, `?src=instagram`), fresh angle: three coins, six tosses, built bottom up; an app skips the slow, deliberate part; a prompt for reflection, not a forecast | Spirituality |
+
+Every listed Clarity article has at least one Threads post. Next oldest: sacred geometry, astrology (2026-11-09), then the 2026-11-10 round onward.
