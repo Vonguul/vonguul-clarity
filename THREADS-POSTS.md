@@ -559,3 +559,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | i-ching-for-beginners.md | posted 2026-11-29 (linked, `?src=instagram`), fresh angle: three coins, six tosses, built bottom up; an app skips the slow, deliberate part; a prompt for reflection, not a forecast | Spirituality |
 
 Every listed Clarity article has at least one Threads post. Next oldest: sacred geometry, astrology (2026-11-09), then the 2026-11-10 round onward.
+
+## Daily round 2026-11-30 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| sacred-geometry-for-beginners.md | posted 2026-11-30 (linked, `?src=instagram`), fresh angle: not one system but the same few shapes reinterpreted; the quadrivium was serious study long before crystal grids; the geometry is math, the meaning is interpretation | Sacred Geometry |
+| astrology-for-beginners.md | posted 2026-11-30 (linked, `?src=instagram`), fresh angle: skip houses and aspects at first; a method book lets you watch placements turn into meanings; studies don't show charts beat chance, a vocabulary to think with | Astrology |
+
+Every listed Clarity article has at least one Threads post. Next oldest: gift ideas, pendulum boards (2026-11-10), then the 2026-11-11 round onward.

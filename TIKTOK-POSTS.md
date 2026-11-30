@@ -546,3 +546,16 @@ Next oldest: Kabbalah, manipulation tactics (2026-11-09), then onward.
 |---|---|---|---|
 | hermetic-principles-the-kybalion.md | "The Kybalion says opposites differ only by degree." | posted 2026-11-29 | motion-geometry+voice |
 | astral-projection-getting-started.md | "Read Monroe's 1971 out-of-body book as a record, not proof." | posted 2026-11-29 | motion-geometry |
+
+## Daily round 2026-11-30 (Monday: informational post C1 + repeat, oldest TikTok first: 2026-11-09)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). The info post (AI background, voiceover "Dallin",
+11.5 s) has "AI-generated content" switched ON under "Show more" (seen on before posting) and is logged in vonguul-picks `INFO-POSTS.md`.
+The Kabbalah video (sacred geometry + real product photos, Clarity music bed) carries the day's Clarity voiceover ("Dallin", 144 credits,
+12.4 s), AI label off. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list as "Everyone".
+Next oldest: manipulation tactics (2026-11-09), then the 2026-11-10 round (meditation, oracle cards) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| moon-phases-lunar-rituals-for-beginners.md (info post C1) | "Half the moon is always lit." | posted 2026-11-30 | info-ai (AI label on) |
+| kabbalah-for-beginners.md | "Kabbalah's whole map is ten points and 22 paths." | posted 2026-11-30 | motion-geometry+voice |

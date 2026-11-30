@@ -522,3 +522,15 @@ published"; instagram.com/stories/offbahr/ shows 5 segments, matching today's 5 
 | pendulum-boards-mats-charts.md | posted 2026-11-29 | "Hang them, untangled" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: Human Design, Kabbalah (2026-11-08), then the 2026-11-09 round onward.
+
+## Daily round 2026-11-30 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner with "story is being
+published" and appear in instagram.com/archive/stories/ dated 30 Nov with their link stickers.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| kabbalah-for-beginners.md | posted 2026-11-30 | "Ten points, 22 paths" | still (motion last frame) |
+| human-design-101-free-chart.md | posted 2026-11-30 | "Free chart, then books" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: manipulation tactics, astral projection (2026-11-09), then the 2026-11-10 round onward.
