@@ -559,3 +559,15 @@ Next oldest: manipulation tactics (2026-11-09), then the 2026-11-10 round (medit
 |---|---|---|---|
 | moon-phases-lunar-rituals-for-beginners.md (info post C1) | "Half the moon is always lit." | posted 2026-11-30 | info-ai (AI label on) |
 | kabbalah-for-beginners.md | "Kabbalah's whole map is ten points and 22 paths." | posted 2026-11-30 | motion-geometry+voice |
+
+## Daily round 2026-12-01 (repeats, oldest TikTok first: manipulation tactics, then the 2026-11-10 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). Motion videos (sacred geometry + real product
+photos) with the Clarity music bed; the manipulation tactics video also carries an ElevenLabs voiceover (voice "Dallin", 148 credits,
+12.2 s). No TikTok sound added, Now / Everyone, AI label off. Both listed once in TikTok Studio's content list as "Everyone".
+Next oldest: oracle cards (2026-11-10), then the 2026-11-11 round (shadow work, flameless candles, telescope) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| recognizing-manipulation-tactics.md | "\"Just for you, but decide now\" is two pressure levers at once." | posted 2026-12-01 | motion-geometry+voice |
+| meditation-for-beginners.md | "\"Just sit and focus on your breath\" is almost useless as instruction." | posted 2026-12-01 | motion-geometry |

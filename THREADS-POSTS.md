@@ -570,3 +570,15 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | astrology-for-beginners.md | posted 2026-11-30 (linked, `?src=instagram`), fresh angle: skip houses and aspects at first; a method book lets you watch placements turn into meanings; studies don't show charts beat chance, a vocabulary to think with | Astrology |
 
 Every listed Clarity article has at least one Threads post. Next oldest: gift ideas, pendulum boards (2026-11-10), then the 2026-11-11 round onward.
+
+## Daily round 2026-12-01 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.) Human Design (last 2026-11-01)
+had been skipped by the earlier "next oldest" notes, so it went before pendulum boards.
+
+| Article | Threads post | Topic |
+|---|---|---|
+| human-design-101-free-chart.md | posted 2026-12-01 (linked, `?src=instagram`), fresh angle: every book is written around the five types, so pull the free chart before buying one; not validated science, a journaling prompt not a verdict | Human Design |
+| gift-ideas-tarot-astrology-human-design.md | posted 2026-12-01 (linked, `?src=instagram`), fresh angle: don't guess at stones for a crystal collector; a reference book or a geology pocket guide, no remedy claims | Gift Ideas |
+
+Every listed Clarity article has at least one Threads post. Next oldest: pendulum boards (2026-11-10), then the 2026-11-11 round onward.

@@ -534,3 +534,15 @@ published" and appear in instagram.com/archive/stories/ dated 30 Nov with their 
 | human-design-101-free-chart.md | posted 2026-11-30 | "Free chart, then books" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: manipulation tactics, astral projection (2026-11-09), then the 2026-11-10 round onward.
+
+## Daily round 2026-12-01 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner and appear in
+instagram.com/archive/stories/ dated 1 Dec with their link stickers.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| recognizing-manipulation-tactics.md | posted 2026-12-01 | "Learn the six levers" | still (motion last frame) |
+| astral-projection-getting-started.md | posted 2026-12-01 | "Set up the room first" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: numerology, sage (2026-11-10), then the 2026-11-11 round onward.
