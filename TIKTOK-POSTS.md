@@ -571,3 +571,15 @@ Next oldest: oracle cards (2026-11-10), then the 2026-11-11 round (shadow work, 
 |---|---|---|---|
 | recognizing-manipulation-tactics.md | "\"Just for you, but decide now\" is two pressure levers at once." | posted 2026-12-01 | motion-geometry+voice |
 | meditation-for-beginners.md | "\"Just sit and focus on your breath\" is almost useless as instruction." | posted 2026-12-01 | motion-geometry |
+
+## Daily round 2026-12-02 (repeats, oldest TikTok first: oracle cards, then the 2026-11-11 round)
+
+2 Clarity posts today (Picks had 3 incl. the informational post P2; they are in `../vonguul-picks/TIKTOK-POSTS.md`). Motion videos
+(sacred geometry + real product photos) with the Clarity music bed; the oracle cards video also carries an ElevenLabs voiceover (voice
+"Dallin", 154 credits, 11.8 s). No TikTok sound added, Now / Everyone, AI label off. Both listed once in TikTok Studio's content list.
+Next oldest: flameless candles, telescope (2026-11-11), then onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| oracle-cards-for-beginners.md | "An oracle deck has no fixed structure. Its own guidebook is the reference." | posted 2026-12-02 | motion-geometry+voice |
+| shadow-work-journaling-for-beginners.md | "One intense shadow work session, then the workbook never opens again." | posted 2026-12-02 | motion-geometry |

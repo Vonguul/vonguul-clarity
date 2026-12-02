@@ -582,3 +582,14 @@ had been skipped by the earlier "next oldest" notes, so it went before pendulum 
 | gift-ideas-tarot-astrology-human-design.md | posted 2026-12-01 (linked, `?src=instagram`), fresh angle: don't guess at stones for a crystal collector; a reference book or a geology pocket guide, no remedy claims | Gift Ideas |
 
 Every listed Clarity article has at least one Threads post. Next oldest: pendulum boards (2026-11-10), then the 2026-11-11 round onward.
+
+## Daily round 2026-12-02 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| pendulum-boards-mats-charts.md | posted 2026-12-02 (linked, `?src=instagram`), fresh angle: light tumbled-crystal pendulums wobble, hard to read on a chart with small sections, so people move to brass; the swing comes from your own hand, the answers are yours not the board's | Pendulum Divination |
+| kabbalah-for-beginners.md | posted 2026-12-02 (linked, `?src=instagram`), fresh angle: not the red string bracelet; a centuries-old interpretive tradition built on the Tree of Life (ten Sefirot, 22 paths); start with a guide that maps them before the older texts | Kabbalah |
+
+Every listed Clarity article has at least one Threads post. Next oldest: manipulation tactics (2026-11-11), then flameless candles, telescope (2026-11-12) onward.

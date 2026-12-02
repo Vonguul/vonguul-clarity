@@ -546,3 +546,15 @@ instagram.com/archive/stories/ dated 1 Dec with their link stickers.
 | astral-projection-getting-started.md | posted 2026-12-01 | "Set up the room first" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: numerology, sage (2026-11-10), then the 2026-11-11 round onward.
+
+## Daily round 2026-12-02 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner and appear in
+instagram.com/archive/stories/ dated 2 Dec with their link stickers.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| numerology-for-beginners.md | posted 2026-12-02 | "Angel numbers, explained" | still (motion last frame) |
+| sage-smudging-energy-cleansing.md | posted 2026-12-02 | "Start with rosemary" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-11 round onward.
