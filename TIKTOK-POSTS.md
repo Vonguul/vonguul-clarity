@@ -583,3 +583,16 @@ Next oldest: flameless candles, telescope (2026-11-11), then onward.
 |---|---|---|---|
 | oracle-cards-for-beginners.md | "An oracle deck has no fixed structure. Its own guidebook is the reference." | posted 2026-12-02 | motion-geometry+voice |
 | shadow-work-journaling-for-beginners.md | "One intense shadow work session, then the workbook never opens again." | posted 2026-12-02 | motion-geometry |
+
+## Daily round 2026-12-03 (repeats, oldest TikTok first: flameless candles, telescope)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). Motion videos (sacred geometry + real product
+photos) with the Clarity music bed; the flameless candles video also carries an ElevenLabs voiceover (voice "Dallin", 159 credits,
+12.7 s). No TikTok sound added, Now / Everyone, AI label off. Both listed once in TikTok Studio's content list. The flameless caption lost
+its first hashtag (#meditationspace) and it was re-typed at the end before posting.
+Next oldest: the 2026-11-12 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| flameless-candles-smart-lighting-for-ritual.md | "Warm evening light changes how a room feels." | posted 2026-12-03 | motion-geometry+voice |
+| telescope-stargazing-for-beginners.md | "Cloudy night? Put 60,000 stars on the ceiling." | posted 2026-12-03 | motion-geometry |

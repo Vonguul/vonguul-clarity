@@ -593,3 +593,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | kabbalah-for-beginners.md | posted 2026-12-02 (linked, `?src=instagram`), fresh angle: not the red string bracelet; a centuries-old interpretive tradition built on the Tree of Life (ten Sefirot, 22 paths); start with a guide that maps them before the older texts | Kabbalah |
 
 Every listed Clarity article has at least one Threads post. Next oldest: manipulation tactics (2026-11-11), then flameless candles, telescope (2026-11-12) onward.
+
+## Daily round 2026-12-03 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| recognizing-manipulation-tactics.md | posted 2026-12-03 (linked, `?src=instagram`), fresh angle: forced teaming from The Gift of Fear, a stranger's "we're in this together"; the risk is talking yourself out of the uneasy feeling because it seems rude | Psychology |
+| flameless-candles-smart-lighting-for-ritual.md | posted 2026-12-03 (linked, `?src=instagram`), fresh angle: a moving LED flame that throws light on walls and ceiling is what reads as real; a real flame for symbolism is a personal call; lighting changes mood, doesn't make a ritual work | Meditation (community) |
+
+Every listed Clarity article has at least one Threads post. Next oldest: telescope (2026-11-12), then the 2026-11-13 round onward.
