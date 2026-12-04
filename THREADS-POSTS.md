@@ -604,3 +604,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | flameless-candles-smart-lighting-for-ritual.md | posted 2026-12-03 (linked, `?src=instagram`), fresh angle: a moving LED flame that throws light on walls and ceiling is what reads as real; a real flame for symbolism is a personal call; lighting changes mood, doesn't make a ritual work | Meditation (community) |
 
 Every listed Clarity article has at least one Threads post. Next oldest: telescope (2026-11-12), then the 2026-11-13 round onward.
+
+## Daily round 2026-12-04 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| telescope-stargazing-for-beginners.md | posted 2026-12-04 (linked, `?src=instagram`), fresh angle: binoculars and a star chart before any telescope; wide field makes finding easy (Moon's craters, Jupiter's moons, Pleiades); learning where things are matters more than optics; astronomy is science, astrology isn't | Astronomy |
+| tarot-decks-after-your-first.md | posted 2026-12-04 (linked, `?src=instagram`), fresh angle: The Wild Unknown swaps scenes for spare animal and nature drawings, less story per card, better as a second or third deck; no deck makes readings more accurate | Tarot |
+
+Every listed Clarity article has at least one Threads post. Next oldest: scrying (2026-11-13), then the 2026-11-14 round (tea leaf reading, Wheel of the Year) onward.

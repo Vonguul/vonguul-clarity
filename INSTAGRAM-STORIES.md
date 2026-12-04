@@ -570,3 +570,15 @@ instagram.com/archive/stories/ dated 3 Dec.
 | tarot-decks-after-your-first.md | posted 2026-12-03 | "See the 1909 colors" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: flameless candles, telescope (2026-11-12), then the 2026-11-13 round onward.
+
+## Daily round 2026-12-04 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner and appear in
+instagram.com/archive/stories/ dated 4 Dec with their link stickers.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| flameless-candles-smart-lighting-for-ritual.md | posted 2026-12-04 | "Candlelight, no flame" | still (motion last frame) |
+| telescope-stargazing-for-beginners.md | posted 2026-12-04 | "Binoculars before a scope" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-13 round onward.

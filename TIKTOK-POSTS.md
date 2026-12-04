@@ -596,3 +596,17 @@ Next oldest: the 2026-11-12 round onward.
 |---|---|---|---|
 | flameless-candles-smart-lighting-for-ritual.md | "Warm evening light changes how a room feels." | posted 2026-12-03 | motion-geometry+voice |
 | telescope-stargazing-for-beginners.md | "Cloudy night? Put 60,000 stars on the ceiling." | posted 2026-12-03 | motion-geometry |
+
+## Daily round 2026-12-04 (Friday: informational post C2 + repeats, oldest TikTok first: tarot decks)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). The informational post C2 (AI background, voiceover
+"Dallin", 9.7 s voice, 10.9 s video, rendered `--title-y 880` so the title sits below the Moon) has "AI-generated content" switched ON under
+"Show more" (seen on before posting) and is logged in `../vonguul-picks/INFO-POSTS.md`. The tarot decks video (motion-geometry, music bed)
+carries the day's Clarity voiceover ("Dallin", 150 credits, 9.5 s); AI label off. No TikTok sound added, Now / Everyone. Both listed once in
+TikTok Studio's content list.
+Next oldest: i-ching (2026-11-12), then the 2026-11-13 round (sacred geometry, scrying, tea leaf reading) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| moon-phases-lunar-rituals-for-beginners.md (info post C2) | "We only ever see one side of the Moon." | posted 2026-12-04 | info-ai (AI label on) |
+| tarot-decks-after-your-first.md | "Your second tarot deck should fix something about your first." | posted 2026-12-04 | motion-geometry+voice |
