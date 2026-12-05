@@ -582,3 +582,15 @@ instagram.com/archive/stories/ dated 4 Dec with their link stickers.
 | telescope-stargazing-for-beginners.md | posted 2026-12-04 | "Binoculars before a scope" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-13 round onward.
+
+## Daily round 2026-12-05 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner and appear in
+instagram.com/archive/stories/ dated 5 Dec.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| scrying-for-beginners.md | posted 2026-12-05 | "Try a bowl of water first" | still (motion last frame) |
+| tea-leaf-reading-for-beginners.md | posted 2026-12-05 | "Look at shapes first" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: palmistry, Wheel of the Year (2026-11-14), then the 2026-11-15 round onward.

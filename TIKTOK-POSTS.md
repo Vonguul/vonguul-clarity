@@ -610,3 +610,15 @@ Next oldest: i-ching (2026-11-12), then the 2026-11-13 round (sacred geometry, s
 |---|---|---|---|
 | moon-phases-lunar-rituals-for-beginners.md (info post C2) | "We only ever see one side of the Moon." | posted 2026-12-04 | info-ai (AI label on) |
 | tarot-decks-after-your-first.md | "Your second tarot deck should fix something about your first." | posted 2026-12-04 | motion-geometry+voice |
+
+## Daily round 2026-12-05 (repeats, oldest TikTok first: i-ching, then the 2026-11-13 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). Motion videos (sacred geometry + real product
+photos) with the Clarity music bed; the I Ching video also carries an ElevenLabs voiceover (voice "Dallin", 158 credits, 12.9 s video).
+No TikTok sound added, Now / Everyone, AI label off. Both listed once in TikTok Studio's content list.
+Next oldest: scrying, tea leaf reading (2026-11-13), then the 2026-11-14 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| i-ching-for-beginners.md | "Six coin tosses build an I Ching hexagram, bottom line first." | posted 2026-12-05 | motion-geometry+voice |
+| sacred-geometry-for-beginners.md | "Draw the Flower of Life once with a compass." | posted 2026-12-05 | motion-geometry |

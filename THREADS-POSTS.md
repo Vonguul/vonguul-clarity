@@ -615,3 +615,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | tarot-decks-after-your-first.md | posted 2026-12-04 (linked, `?src=instagram`), fresh angle: The Wild Unknown swaps scenes for spare animal and nature drawings, less story per card, better as a second or third deck; no deck makes readings more accurate | Tarot |
 
 Every listed Clarity article has at least one Threads post. Next oldest: scrying (2026-11-13), then the 2026-11-14 round (tea leaf reading, Wheel of the Year) onward.
+
+## Daily round 2026-12-05 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| scrying-for-beginners.md | posted 2026-12-05 (linked, `?src=instagram`), fresh angle: try it free first with a dark bowl of water, dim room, candle out of the reflection, 10-15 minutes, write down what you notice; what shows up comes from your own mind, not the future | Scrying |
+| tea-leaf-reading-for-beginners.md | posted 2026-12-05 (linked, `?src=instagram`), fresh angle: loose tea, plain white sloping cup, no strainer, swirl three times and turn it over; most symbol meanings were written down by Victorian and Edwardian fortune-tellers; reflection, not a forecast | Tasseography |
+
+Every listed Clarity article has at least one Threads post. Next oldest: Wheel of the Year (2026-11-14), then the 2026-11-15 round onward.
