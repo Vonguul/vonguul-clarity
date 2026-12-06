@@ -626,3 +626,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | tea-leaf-reading-for-beginners.md | posted 2026-12-05 (linked, `?src=instagram`), fresh angle: loose tea, plain white sloping cup, no strainer, swirl three times and turn it over; most symbol meanings were written down by Victorian and Edwardian fortune-tellers; reflection, not a forecast | Tasseography |
 
 Every listed Clarity article has at least one Threads post. Next oldest: Wheel of the Year (2026-11-14), then the 2026-11-15 round onward.
+
+## Daily round 2026-12-06 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| wheel-of-the-year-yule-for-beginners.md | posted 2026-12-06 (linked, `?src=instagram`), fresh angle: a quiet Yule for one: lights off at sunset, one candle, write what to leave behind and what to grow; solstice around December 21, check the exact time; astronomy, no belief required | Winter Solstice |
+| palmistry-for-beginners.md | posted 2026-12-06 (linked, `?src=instagram`), fresh angle: look at both palms side by side and notice differences before any meanings; writing hand read as now, the other as what you started with; no good evidence the lines predict anything | Palmistry |
+
+Every listed Clarity article has at least one Threads post. Next oldest: Hermetic Principles (2026-11-15), then the 2026-11-16 round (chakras, enneagram) onward.

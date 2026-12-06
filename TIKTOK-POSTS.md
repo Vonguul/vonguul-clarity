@@ -622,3 +622,15 @@ Next oldest: scrying, tea leaf reading (2026-11-13), then the 2026-11-14 round o
 |---|---|---|---|
 | i-ching-for-beginners.md | "Six coin tosses build an I Ching hexagram, bottom line first." | posted 2026-12-05 | motion-geometry+voice |
 | sacred-geometry-for-beginners.md | "Draw the Flower of Life once with a compass." | posted 2026-12-05 | motion-geometry |
+
+## Daily round 2026-12-06 (repeats, oldest TikTok first: the 2026-11-13 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). Motion videos (sacred geometry + real product
+photos) with the Clarity music bed; the scrying video also carries an ElevenLabs voiceover (voice "Dallin", 158 credits, 13.3 s video).
+No TikTok sound added, Now / Everyone, AI label off. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-14 round (Wheel of the Year) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| scrying-for-beginners.md | "Why do images seem to form in a dark mirror?" | posted 2026-12-06 | motion-geometry+voice |
+| tea-leaf-reading-for-beginners.md | "Leave a little tea in the cup, swirl it three times, then turn it upside down." | posted 2026-12-06 | motion-geometry |

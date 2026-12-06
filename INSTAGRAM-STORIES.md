@@ -594,3 +594,15 @@ instagram.com/archive/stories/ dated 5 Dec.
 | tea-leaf-reading-for-beginners.md | posted 2026-12-05 | "Look at shapes first" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: palmistry, Wheel of the Year (2026-11-14), then the 2026-11-15 round onward.
+
+## Daily round 2026-12-06 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner and appear in
+instagram.com/archive/stories/ under 6 Dec with their link stickers.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| palmistry-for-beginners.md | posted 2026-12-06 | "Compare both palms" | still (motion last frame) |
+| wheel-of-the-year-yule-for-beginners.md | posted 2026-12-06 | "A quiet Yule for one" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-15 round onward.
