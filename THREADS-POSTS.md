@@ -637,3 +637,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | palmistry-for-beginners.md | posted 2026-12-06 (linked, `?src=instagram`), fresh angle: look at both palms side by side and notice differences before any meanings; writing hand read as now, the other as what you started with; no good evidence the lines predict anything | Palmistry |
 
 Every listed Clarity article has at least one Threads post. Next oldest: Hermetic Principles (2026-11-15), then the 2026-11-16 round (chakras, enneagram) onward.
+
+## Daily round 2026-12-07 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| hermetic-principles-the-kybalion.md | posted 2026-12-07 (linked, `?src=instagram`), fresh angle: the seven principles come from a 1908 book; the Corpus Hermeticum and Asclepius are much older and don't contain that framework; read them in a good translation and compare | Hermetic Principles |
+| chakras-for-beginners.md | posted 2026-12-07 (linked, `?src=instagram`), fresh angle: the rainbow seven-chakra poster was largely shaped by 20th-century Western writers, older Indian texts don't agree on one list; no evidence they're energy centers; useful as a life-area checklist | Chakras |
+
+Every listed Clarity article has at least one Threads post. Next oldest: enneagram (2026-11-16), then the 2026-11-17 round (yoga gear, astral projection) onward.

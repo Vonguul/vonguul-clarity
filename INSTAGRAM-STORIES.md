@@ -606,3 +606,15 @@ instagram.com/archive/stories/ under 6 Dec with their link stickers.
 | wheel-of-the-year-yule-for-beginners.md | posted 2026-12-06 | "A quiet Yule for one" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-15 round onward.
+
+## Daily round 2026-12-07 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner and appear in
+instagram.com/archive/stories/ under 7 Dec.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| chakras-for-beginners.md | posted 2026-12-07 | "Start with a notebook" | still (motion last frame) |
+| enneagram-for-beginners.md | posted 2026-12-07 | "Ask someone who knows you" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-16 round (yoga gear, 2027 planners) onward.

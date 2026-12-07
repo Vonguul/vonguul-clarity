@@ -634,3 +634,15 @@ Next oldest: the 2026-11-14 round (Wheel of the Year) onward.
 |---|---|---|---|
 | scrying-for-beginners.md | "Why do images seem to form in a dark mirror?" | posted 2026-12-06 | motion-geometry+voice |
 | tea-leaf-reading-for-beginners.md | "Leave a little tea in the cup, swirl it three times, then turn it upside down." | posted 2026-12-06 | motion-geometry |
+
+## Daily round 2026-12-07 (repeats, oldest TikTok first: Wheel of the Year, then the 2026-11-15 round)
+
+2 Clarity posts today (Picks had 3 including info post P3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). Motion videos (sacred geometry +
+real product photos) with the Clarity music bed; the Wheel of the Year video also carries an ElevenLabs voiceover (voice "Dallin", 163 credits,
+12.7 s video). No TikTok sound added, Now / Everyone, AI label off. Both listed once in TikTok Studio's content list.
+Next oldest: palmistry (2026-11-15), then the 2026-11-16 round (pendulum boards, chakras) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| wheel-of-the-year-yule-for-beginners.md | "A quiet Yule for one: one candle at sunset." | posted 2026-12-07 | motion-geometry+voice |
+| astrology-for-beginners.md | "Your sun sign is one placement out of dozens." | posted 2026-12-07 | motion-geometry |
