@@ -648,3 +648,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | chakras-for-beginners.md | posted 2026-12-07 (linked, `?src=instagram`), fresh angle: the rainbow seven-chakra poster was largely shaped by 20th-century Western writers, older Indian texts don't agree on one list; no evidence they're energy centers; useful as a life-area checklist | Chakras |
 
 Every listed Clarity article has at least one Threads post. Next oldest: enneagram (2026-11-16), then the 2026-11-17 round (yoga gear, astral projection) onward.
+
+## Daily round 2026-12-08 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| enneagram-for-beginners.md | posted 2026-12-08 (linked, `?src=instagram`), fresh angle: skip the paid test, read all nine descriptions and notice the ones that make you uncomfortable; the modern system is 20th century, research support thin; a vocabulary, not a measurement | Enneagram |
+| yoga-gear-for-meditation-practice.md | posted 2026-12-08 (linked, `?src=instagram`), fresh angle: choosing a mat: thick and soft if you mostly sit, kneel and stretch; firmer if you do standing poses; research supports modest flexibility and balance gains, not treatment claims | Meditation (community) |
+
+Every listed Clarity article has at least one Threads post. Next oldest: astral projection (2026-11-17), then the 2026-11-18 round onward.

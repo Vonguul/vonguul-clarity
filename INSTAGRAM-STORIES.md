@@ -618,3 +618,15 @@ instagram.com/archive/stories/ under 7 Dec.
 | enneagram-for-beginners.md | posted 2026-12-07 | "Ask someone who knows you" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-16 round (yoga gear, 2027 planners) onward.
+
+## Daily round 2026-12-08 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows 10 segments (12-07's 5 plus today's 5).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| yoga-gear-for-meditation-practice.md | posted 2026-12-08 | "A block makes a seat" | still (motion last frame) |
+| 2027-astrology-moon-planners-calendars.md | posted 2026-12-08 | "Try a free moon calendar" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: the 2026-11-17 round onward.

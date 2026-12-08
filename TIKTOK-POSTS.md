@@ -646,3 +646,15 @@ Next oldest: palmistry (2026-11-15), then the 2026-11-16 round (pendulum boards,
 |---|---|---|---|
 | wheel-of-the-year-yule-for-beginners.md | "A quiet Yule for one: one candle at sunset." | posted 2026-12-07 | motion-geometry+voice |
 | astrology-for-beginners.md | "Your sun sign is one placement out of dozens." | posted 2026-12-07 | motion-geometry |
+
+## Daily round 2026-12-08 (repeats, oldest TikTok first: palmistry, then the 2026-11-16 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). Motion videos (sacred geometry + real product
+photos) with the Clarity music bed; the palmistry video also carries an ElevenLabs voiceover (voice "Dallin", 171 credits, 14.5 s video).
+No TikTok sound added, Now / Everyone, AI label off. Both listed once in TikTok Studio's content list.
+Next oldest: chakras (2026-11-16), then the 2026-11-17 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| palmistry-for-beginners.md | "Look at both palms side by side before any book." | posted 2026-12-08 | motion-geometry+voice |
+| pendulum-boards-mats-charts.md | "Pendulum board or mat? It depends where you practice." | posted 2026-12-08 | motion-geometry |
