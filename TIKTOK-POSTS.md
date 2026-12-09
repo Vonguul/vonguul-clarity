@@ -658,3 +658,16 @@ Next oldest: chakras (2026-11-16), then the 2026-11-17 round onward.
 |---|---|---|---|
 | palmistry-for-beginners.md | "Look at both palms side by side before any book." | posted 2026-12-08 | motion-geometry+voice |
 | pendulum-boards-mats-charts.md | "Pendulum board or mat? It depends where you practice." | posted 2026-12-08 | motion-geometry |
+
+## Daily round 2026-12-09 (Wednesday: informational post C3 + repeats, oldest TikTok first: chakras)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). The informational post C3 (AI background, voiceover
+"Dallin", 153 credits, 11.3 s video, default title position) has "AI-generated content" switched ON under "Show more" (read as on by JS
+before posting) and is logged in `../vonguul-picks/INFO-POSTS.md`. The chakras video (motion-geometry, music bed) carries the day's Clarity
+voiceover ("Dallin", 150 credits, 12.3 s); AI label off. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-17 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| moon-phases-lunar-rituals-for-beginners.md (info post C3) | "The Moon moves the oceans" | posted 2026-12-09 | info-ai (AI label on) |
+| chakras-for-beginners.md | "Try the chakras with just a notebook." | posted 2026-12-09 | motion-geometry+voice |

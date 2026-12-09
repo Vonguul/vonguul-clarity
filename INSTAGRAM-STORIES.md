@@ -630,3 +630,15 @@ shows 10 segments (12-07's 5 plus today's 5).
 | 2027-astrology-moon-planners-calendars.md | posted 2026-12-08 | "Try a free moon calendar" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: the 2026-11-17 round onward.
+
+## Daily round 2026-12-09 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes, including the viewport change). Both moved to the
+Planner; instagram.com/stories/offbahr/ shows 10 segments (12-08's 5 plus today's 5).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| incense-for-beginners-sticks-cones-holders.md | posted 2026-12-09 | "Catch the ash first" | still (motion last frame) |
+| pendulum-dowsing-for-beginners.md | posted 2026-12-09 | "Try the cup test" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: tarot for beginners (2026-11-18), then the 2026-11-19 round onward.

@@ -659,3 +659,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | yoga-gear-for-meditation-practice.md | posted 2026-12-08 (linked, `?src=instagram`), fresh angle: choosing a mat: thick and soft if you mostly sit, kneel and stretch; firmer if you do standing poses; research supports modest flexibility and balance gains, not treatment claims | Meditation (community) |
 
 Every listed Clarity article has at least one Threads post. Next oldest: astral projection (2026-11-17), then the 2026-11-18 round onward.
+
+## Daily round 2026-12-09 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| astral-projection-getting-started.md | posted 2026-12-09 (linked, `?src=instagram`), fresh angle: sleep researchers link many out-of-body reports with sleep paralysis and the hypnagogic state, normal and harmless; it can be startling, it's common and passes; a dark quiet room and an eye mask are the only gear | Astral Projection |
+| pendulum-dowsing-for-beginners.md | posted 2026-12-09 (linked, `?src=instagram`), fresh angle: the blind cup test; something real would beat chance over many tries, if it follows what you expect it drops to chance; free and more telling than any book | Pendulum Divination |
+
+Every listed Clarity article has at least one Threads post. Next oldest: 2027 planners (2026-11-18), then the 2026-11-19 round (incense, meditation) onward.
