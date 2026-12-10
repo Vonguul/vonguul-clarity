@@ -642,3 +642,15 @@ Planner; instagram.com/stories/offbahr/ shows 10 segments (12-08's 5 plus today'
 | pendulum-dowsing-for-beginners.md | posted 2026-12-09 | "Try the cup test" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: tarot for beginners (2026-11-18), then the 2026-11-19 round onward.
+
+## Daily round 2026-12-10 (repeats, oldest Story first)
+
+Picks' 3 Stories and the Movement Story are in `../vonguul-picks/` (same process notes). Both moved to the Planner;
+instagram.com/stories/offbahr/ shows 9 segments afterwards.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| tarot-for-beginners.md | posted 2026-12-10 | "Read the free meanings" | still (motion last frame) |
+| crystals-for-beginners.md | posted 2026-12-10 | "Learn what it really is" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: hermetic principles (2026-11-19), then the 2026-11-20 round onward.

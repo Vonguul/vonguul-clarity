@@ -671,3 +671,15 @@ Next oldest: the 2026-11-17 round onward.
 |---|---|---|---|
 | moon-phases-lunar-rituals-for-beginners.md (info post C3) | "The Moon moves the oceans" | posted 2026-12-09 | info-ai (AI label on) |
 | chakras-for-beginners.md | "Try the chakras with just a notebook." | posted 2026-12-09 | motion-geometry+voice |
+
+## Daily round 2026-12-10 (Thursday: repeats, oldest TikTok first: the 2026-11-17 round)
+
+2 Clarity posts today (Picks had 2 plus the Movement video; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No voiceover: ElevenLabs was
+under the 20,000-credit floor (18,796 left), so both carry the music bed only. motion-geometry, AI label seen off before posting. No TikTok
+sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-18 round (2027 planners, incense) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| enneagram-for-beginners.md | "Find your Enneagram type without a paid test." | posted 2026-12-10 | motion-geometry |
+| yoga-gear-for-meditation-practice.md | "Sitting still hurts? Try ten minutes on a mat first." | posted 2026-12-10 | motion-geometry |

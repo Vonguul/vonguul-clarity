@@ -670,3 +670,15 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | pendulum-dowsing-for-beginners.md | posted 2026-12-09 (linked, `?src=instagram`), fresh angle: the blind cup test; something real would beat chance over many tries, if it follows what you expect it drops to chance; free and more telling than any book | Pendulum Divination |
 
 Every listed Clarity article has at least one Threads post. Next oldest: 2027 planners (2026-11-18), then the 2026-11-19 round (incense, meditation) onward.
+
+## Daily round 2026-12-10 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts and the Movement post are in `../vonguul-picks/`.) The planners draft came out at
+447 characters; it was replaced (select all, retype) with a 370-character version before posting.
+
+| Article | Threads post | Topic |
+|---|---|---|
+| 2027-astrology-moon-planners-calendars.md | posted 2026-12-10 (linked, `?src=instagram`), fresh angle: the dates are astronomy and accurate, what a transit means has no controlled evidence; new to it? a moon wall calendar beats a daily planetary guide, a reason to pause at new and full moons | Astrology Threads (community) |
+| incense-for-beginners-sticks-cones-holders.md | posted 2026-12-10 (linked, `?src=instagram`), fresh angle: backflow burners only work with cones that have a hole in the base, mostly for the look; open a window, never leave it unattended | Meditation |
+
+Every listed Clarity article has at least one Threads post. Next oldest: meditation (2026-11-19), then the 2026-11-20 round onward.
