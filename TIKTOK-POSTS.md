@@ -683,3 +683,15 @@ Next oldest: the 2026-11-18 round (2027 planners, incense) onward.
 |---|---|---|---|
 | enneagram-for-beginners.md | "Find your Enneagram type without a paid test." | posted 2026-12-10 | motion-geometry |
 | yoga-gear-for-meditation-practice.md | "Sitting still hurts? Try ten minutes on a mat first." | posted 2026-12-10 | motion-geometry |
+
+## Daily round 2026-12-11 (Friday: repeats, oldest TikTok first: the 2026-11-18 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No voiceover and no informational post: ElevenLabs was
+under the 20,000-credit floor (18,725 left), so both carry the music bed only. motion-geometry, AI label seen off before posting. No TikTok
+sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-19 round (pendulum dowsing, tarot) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| 2027-astrology-moon-planners-calendars.md | "Track the moon free for a month before you buy a 2027 planner." | posted 2026-12-11 | motion-geometry |
+| incense-for-beginners-sticks-cones-holders.md | "New to incense? Start with a variety pack, not a big box of one scent." | posted 2026-12-11 | motion-geometry |

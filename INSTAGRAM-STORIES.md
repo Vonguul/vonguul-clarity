@@ -654,3 +654,15 @@ instagram.com/stories/offbahr/ shows 9 segments afterwards.
 | crystals-for-beginners.md | posted 2026-12-10 | "Learn what it really is" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: hermetic principles (2026-11-19), then the 2026-11-20 round onward.
+
+## Daily round 2026-12-11 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows 9 segments afterwards, both opened and checked.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| hermetic-principles-the-kybalion.md | posted 2026-12-11 | "A readable translation" | still (motion last frame) |
+| dream-interpretation-books.md | posted 2026-12-11 | "Pick your approach" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: magical herbs (2026-11-20), then the 2026-11-21 round (meditation, Jung archetypes) onward.

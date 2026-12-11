@@ -682,3 +682,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts and the Movement pos
 | incense-for-beginners-sticks-cones-holders.md | posted 2026-12-10 (linked, `?src=instagram`), fresh angle: backflow burners only work with cones that have a hole in the base, mostly for the look; open a window, never leave it unattended | Meditation |
 
 Every listed Clarity article has at least one Threads post. Next oldest: meditation (2026-11-19), then the 2026-11-20 round onward.
+
+## Daily round 2026-12-11 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| meditation-for-beginners.md | posted 2026-12-11 (linked, `?src=instagram`), fresh angle: try it free before buying a cushion; UCLA's Mindful Awareness Research Center has free guided meditations, not everyone gets something out of it; if you do and sitting hurts, then fix the seat | Meditation (community) |
+| manifestation-law-of-attraction-for-beginners.md | posted 2026-12-11 (linked, `?src=instagram`), fresh angle: affirmations work as self-talk, not a signal to the universe; a mental note is easy to forget, a card you see gets read; the useful test is whether you did the next concrete thing | Manifestation |
+
+Every listed Clarity article has at least one Threads post. Next oldest: moon phases (2026-11-20), then the 2026-11-21 round (lucid dreaming, dream interpretation) onward.
