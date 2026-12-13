@@ -695,3 +695,15 @@ Next oldest: the 2026-11-19 round (pendulum dowsing, tarot) onward.
 |---|---|---|---|
 | 2027-astrology-moon-planners-calendars.md | "Track the moon free for a month before you buy a 2027 planner." | posted 2026-12-11 | motion-geometry |
 | incense-for-beginners-sticks-cones-holders.md | "New to incense? Start with a variety pack, not a big box of one scent." | posted 2026-12-11 | motion-geometry |
+
+## Daily round 2026-12-13 (Sunday: repeats, oldest TikTok first: the 2026-11-19 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No voiceover: ElevenLabs was under the 20,000-credit floor
+(18,725 left), so both carry the music bed only. motion-geometry, AI label seen off before posting. No TikTok sound added, Now / Everyone. Both
+listed once in TikTok Studio's content list. No 2026-12-12 round was run.
+Next oldest: the 2026-11-20 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| pendulum-dowsing-for-beginners.md | "Your pendulum's yes isn't always clockwise." | posted 2026-12-13 | motion-geometry |
+| tarot-for-beginners.md | "A tarot journal teaches more than more theory." | posted 2026-12-13 | motion-geometry |

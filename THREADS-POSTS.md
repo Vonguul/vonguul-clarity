@@ -693,3 +693,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | manifestation-law-of-attraction-for-beginners.md | posted 2026-12-11 (linked, `?src=instagram`), fresh angle: affirmations work as self-talk, not a signal to the universe; a mental note is easy to forget, a card you see gets read; the useful test is whether you did the next concrete thing | Manifestation |
 
 Every listed Clarity article has at least one Threads post. Next oldest: moon phases (2026-11-20), then the 2026-11-21 round (lucid dreaming, dream interpretation) onward.
+
+## Daily round 2026-12-13 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.) No 2026-12-12 round was run.
+
+| Article | Threads post | Topic |
+|---|---|---|
+| moon-phases-lunar-rituals-for-beginners.md | posted 2026-12-13 (linked, `?src=instagram`), fresh angle: moon practices fade after the first month; a guided journal with one reflection prompt per phase keeps a next step; tides are real physics, the mood claims haven't held up; the pause every two weeks is the useful part | Moon Phases |
+| lucid-dreaming-getting-started.md | posted 2026-12-13 (linked, `?src=instagram`), fresh angle: costs nothing to start tonight; a reality check (hands, clock twice) done often while awake starts showing up in dreams, often the moment lucidity kicks in; sleep-lab research backs the phenomenon, not the wellness promises | Lucid Dreaming |
+
+Every listed Clarity article has at least one Threads post. Next oldest: dream interpretation (2026-11-21), then the 2026-11-22 round onward.

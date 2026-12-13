@@ -666,3 +666,15 @@ shows 9 segments afterwards, both opened and checked.
 | dream-interpretation-books.md | posted 2026-12-11 | "Pick your approach" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: magical herbs (2026-11-20), then the 2026-11-21 round (meditation, Jung archetypes) onward.
+
+## Daily round 2026-12-13 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows 6 segments afterwards. No 2026-12-12 round was run.
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| magical-herbs-for-beginners.md | posted 2026-12-13 | "Check safety first" | still (motion last frame) |
+| meditation-for-beginners.md | posted 2026-12-13 | "A cue to start and stop" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: Jung archetypes (2026-11-21), then the 2026-11-22 round onward.
