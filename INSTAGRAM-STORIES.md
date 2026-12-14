@@ -678,3 +678,15 @@ shows 6 segments afterwards. No 2026-12-12 round was run.
 | meditation-for-beginners.md | posted 2026-12-13 | "A cue to start and stop" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: Jung archetypes (2026-11-21), then the 2026-11-22 round onward.
+
+## Daily round 2026-12-14 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+ends with today's 5 (the feng shui Story is the last segment).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| jung-archetypes-for-beginners.md | posted 2026-12-14 | "A vocabulary, not a type" | still (motion last frame) |
+| feng-shui-basics-for-beginners.md | posted 2026-12-14 | "Skip the compass for now" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: reiki (2026-11-22), then the 2026-11-23 round onward.

@@ -704,3 +704,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | lucid-dreaming-getting-started.md | posted 2026-12-13 (linked, `?src=instagram`), fresh angle: costs nothing to start tonight; a reality check (hands, clock twice) done often while awake starts showing up in dreams, often the moment lucidity kicks in; sleep-lab research backs the phenomenon, not the wellness promises | Lucid Dreaming |
 
 Every listed Clarity article has at least one Threads post. Next oldest: dream interpretation (2026-11-21), then the 2026-11-22 round onward.
+
+## Daily round 2026-12-14 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| dream-interpretation-books.md | posted 2026-12-14 (linked, `?src=instagram`), fresh angle: dream books split three ways (dictionaries as folklore, depth psychology, sleep science); none predict anything; as reflection, start with the depth-psychology approach | Dreams |
+| magical-herbs-for-beginners.md | posted 2026-12-14 (linked, `?src=instagram`), fresh angle: craft herbs get their own labelled jars, never the spice shelf; craft-grade bags aren't held to food-safety standards, so the point is never mixing one up with a cooking herb | Herbalism |
+
+Every listed Clarity article has at least one Threads post. Next oldest: Jung archetypes (2026-11-22), then the 2026-11-23 round onward.

@@ -707,3 +707,15 @@ Next oldest: the 2026-11-20 round onward.
 |---|---|---|---|
 | pendulum-dowsing-for-beginners.md | "Your pendulum's yes isn't always clockwise." | posted 2026-12-13 | motion-geometry |
 | tarot-for-beginners.md | "A tarot journal teaches more than more theory." | posted 2026-12-13 | motion-geometry |
+
+## Daily round 2026-12-14 (Monday: repeats, oldest TikTok first: the 2026-11-20 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No info post (queue empty) and no voiceover: ElevenLabs was
+under the 20,000-credit floor (18,725 left), so both carry the music bed only. motion-geometry (octahedron, crystals), AI label read as off before
+posting. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-21 round (magical herbs, dream interpretation) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| crystals-for-beginners.md | "Some crystals fade in a sunny window. Look yours up first." | posted 2026-12-14 | motion-geometry |
+| lucid-dreaming-getting-started.md | "Can't remember your dreams? Start there, not with tricks." | posted 2026-12-14 | motion-geometry |
