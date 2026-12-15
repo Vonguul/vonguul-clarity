@@ -715,3 +715,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | magical-herbs-for-beginners.md | posted 2026-12-14 (linked, `?src=instagram`), fresh angle: craft herbs get their own labelled jars, never the spice shelf; craft-grade bags aren't held to food-safety standards, so the point is never mixing one up with a cooking herb | Herbalism |
 
 Every listed Clarity article has at least one Threads post. Next oldest: Jung archetypes (2026-11-22), then the 2026-11-23 round onward.
+
+## Daily round 2026-12-15 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts and the Tuesday Movement post are logged in `../vonguul-picks/`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| jung-archetypes-for-beginners.md | posted 2026-12-15 (linked, `?src=instagram`), fresh angle: the simplest practice is a notebook; pick one story you keep telling about yourself, which figure you play in it and which you never let yourself play; interpretive ideas, not tested science, a vocabulary not a diagnosis | Psychology |
+| feng-shui-basics-for-beginners.md | posted 2026-12-15 (linked, `?src=instagram`), fresh angle: no controlled evidence furniture changes luck or money; the practical advice (clear entryway, bed with a view of the door) works as plain design; design habits with a philosophy attached | Feng Shui |
+
+Every listed Clarity article has at least one Threads post. Next oldest: reiki (2026-11-23), then the 2026-11-24 round (tarot, crystals) onward.

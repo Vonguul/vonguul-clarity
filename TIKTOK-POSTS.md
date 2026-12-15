@@ -719,3 +719,15 @@ Next oldest: the 2026-11-21 round (magical herbs, dream interpretation) onward.
 |---|---|---|---|
 | crystals-for-beginners.md | "Some crystals fade in a sunny window. Look yours up first." | posted 2026-12-14 | motion-geometry |
 | lucid-dreaming-getting-started.md | "Can't remember your dreams? Start there, not with tricks." | posted 2026-12-14 | motion-geometry |
+
+## Daily round 2026-12-15 (Tuesday: repeats, oldest TikTok first: the 2026-11-21 round)
+
+2 Clarity posts today (Picks had 2 plus the Movement video; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No voiceover: ElevenLabs was under the
+20,000-credit floor (18,725 left), so both carry the music bed only. motion-geometry (pentagram for herbs), AI label seen off before posting. No TikTok
+sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-22 round (Jung archetypes, manifestation) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| magical-herbs-for-beginners.md | "Craft herbs get their own jars, never the spice shelf." | posted 2026-12-15 | motion-geometry |
+| dream-interpretation-books.md | "Dream dictionaries are folklore. Start with your own associations." | posted 2026-12-15 | motion-geometry |

@@ -690,3 +690,15 @@ ends with today's 5 (the feng shui Story is the last segment).
 | feng-shui-basics-for-beginners.md | posted 2026-12-14 | "Skip the compass for now" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: reiki (2026-11-22), then the 2026-11-23 round onward.
+
+## Daily round 2026-12-15 (repeats, oldest Story first)
+
+Picks' 3 Stories and the Movement Story are in `../vonguul-picks/` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows 6 segments, all from today (Movement first, the oracle cards Story is the last segment).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| reiki-self-healing-for-beginners.md | posted 2026-12-15 | "Start with hand positions" | still (motion last frame) |
+| oracle-cards-for-beginners.md | posted 2026-12-15 | "Use it on day one" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: shadow work (2026-11-23), then the 2026-11-24 round (runes, akashic records) onward.
