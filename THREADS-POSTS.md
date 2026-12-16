@@ -726,3 +726,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts and the Tuesday Move
 | feng-shui-basics-for-beginners.md | posted 2026-12-15 (linked, `?src=instagram`), fresh angle: no controlled evidence furniture changes luck or money; the practical advice (clear entryway, bed with a view of the door) works as plain design; design habits with a philosophy attached | Feng Shui |
 
 Every listed Clarity article has at least one Threads post. Next oldest: reiki (2026-11-23), then the 2026-11-24 round (tarot, crystals) onward.
+
+## Daily round 2026-12-16 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| reiki-self-healing-for-beginners.md | posted 2026-12-16 (linked, `?src=instagram`), fresh angle: kits add a crystal wand; it's an optional extra for focusing attention, not a substitute for the hand positions, and the practice is traditionally taught with hands alone; no controlled evidence it treats anything, a relaxation practice | Reiki |
+| tarot-for-beginners.md | posted 2026-12-16 (linked, `?src=instagram`), fresh angle: before buying a deck, spend time with free card meanings; tarot isn't for everyone; no evidence it predicts, a prompt for reflection; if it clicks, the licensed Rider-Waite, not a knockoff | Tarot |
+
+Every listed Clarity article has at least one Threads post. Next oldest: crystals (2026-11-24), then the 2026-11-25 round onward.

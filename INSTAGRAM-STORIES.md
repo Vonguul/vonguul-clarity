@@ -702,3 +702,15 @@ shows 6 segments, all from today (Movement first, the oracle cards Story is the 
 | oracle-cards-for-beginners.md | posted 2026-12-15 | "Use it on day one" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: shadow work (2026-11-23), then the 2026-11-24 round (runes, akashic records) onward.
+
+## Daily round 2026-12-16 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows 5 segments, all from today (the runes Story is the last segment).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| shadow-work-journaling-for-beginners.md | posted 2026-12-16 | "Start with what you judge" | still (motion last frame) |
+| runes-for-beginners.md | posted 2026-12-16 | "Learn them in order" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: akashic records (2026-11-24), then the 2026-11-25 round onward.

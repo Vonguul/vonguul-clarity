@@ -21,4 +21,4 @@ Fresh pin for an article last pinned in batch 97 (November 21). New angle: speci
 
 ## Status
 - [x] Pin video rendered — render_motion.py, sacred geometry + real product photos, music bed
-- [ ] Pins posted — NOT posted 2026-12-15: Pinterest was signed in as "Mind Your Brandness", not @lakeramw/@vonguulian (wrong-account stop condition; the account was not switched). Draft ready: post it on the next run.
+- [ ] Pins posted — NOT posted 2026-12-15: Pinterest was signed in as "Mind Your Brandness", not @lakeramw/@vonguulian (wrong-account stop condition; the account was not switched). Draft ready: post it on the next run. NOT posted 2026-12-16 either: Pinterest was still signed in as "Mind Your Brandness" (not switched).

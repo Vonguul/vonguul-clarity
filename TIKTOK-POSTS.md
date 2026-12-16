@@ -731,3 +731,15 @@ Next oldest: the 2026-11-22 round (Jung archetypes, manifestation) onward.
 |---|---|---|---|
 | magical-herbs-for-beginners.md | "Craft herbs get their own jars, never the spice shelf." | posted 2026-12-15 | motion-geometry |
 | dream-interpretation-books.md | "Dream dictionaries are folklore. Start with your own associations." | posted 2026-12-15 | motion-geometry |
+
+## Daily round 2026-12-16 (Wednesday: repeats, oldest TikTok first: the 2026-11-22 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No info post (queue empty) and no voiceover: ElevenLabs was
+under the 20,000-credit floor (18,725 left), so both carry the music bed only. motion-geometry (metatron for Jung, golden spiral for manifestation),
+AI label read as off before posting. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-25 round (reiki) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| jung-archetypes-for-beginners.md | "Most archetype lists are an author's system, not Jung's." | posted 2026-12-16 | motion-geometry |
+| manifestation-law-of-attraction-for-beginners.md | "Most people quit manifesting in week one. Here's why." | posted 2026-12-16 | motion-geometry |
