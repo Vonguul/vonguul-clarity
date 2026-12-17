@@ -714,3 +714,15 @@ shows 5 segments, all from today (the runes Story is the last segment).
 | runes-for-beginners.md | posted 2026-12-16 | "Learn them in order" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: akashic records (2026-11-24), then the 2026-11-25 round onward.
+
+## Daily round 2026-12-17 (repeats, oldest Story first)
+
+Picks' 3 Stories and the Movement Story are in `../vonguul-picks/` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows 6 segments, all from today (Movement first, the aura Story is the last segment).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| akashic-records-for-beginners.md | posted 2026-12-17 | "Start with the concept" | still (motion last frame) |
+| aura-reading-cleansing-for-beginners.md | posted 2026-12-17 | "Practice before judging" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: candle magic (2026-11-25), then the 2026-11-26 round onward.

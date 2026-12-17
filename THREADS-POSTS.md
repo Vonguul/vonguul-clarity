@@ -737,3 +737,14 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | tarot-for-beginners.md | posted 2026-12-16 (linked, `?src=instagram`), fresh angle: before buying a deck, spend time with free card meanings; tarot isn't for everyone; no evidence it predicts, a prompt for reflection; if it clicks, the licensed Rider-Waite, not a knockoff | Tarot |
 
 Every listed Clarity article has at least one Threads post. Next oldest: crystals (2026-11-24), then the 2026-11-25 round onward.
+
+## Daily round 2026-12-17 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts and the Thursday Movement post are logged in `../vonguul-picks/`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| crystals-for-beginners.md | posted 2026-12-17 (linked, `?src=instagram`), fresh angle: before a big collection, start with two (clear quartz and amethyst, on almost every first-crystal list) and notice whether it resonates; no controlled evidence beyond something to hold and focus on, a focus tool not a remedy | Crystals |
+| sage-smudging-energy-cleansing.md | posted 2026-12-17 (linked, `?src=instagram`), fresh angle: no open flame in an apartment or dorm? a smoke-free spray isn't a lesser version; the point is deliberately clearing a space (clean, open a window, start fresh); no evidence it removes negative energy, the ritual marks a change | Spiritual Threads (community) |
+
+Every listed Clarity article has at least one Threads post. Next oldest: sound healing (2026-11-25), then the 2026-11-26 round (numerology, oracle cards) onward.

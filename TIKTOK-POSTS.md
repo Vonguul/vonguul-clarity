@@ -743,3 +743,15 @@ Next oldest: the 2026-11-25 round (reiki) onward.
 |---|---|---|---|
 | jung-archetypes-for-beginners.md | "Most archetype lists are an author's system, not Jung's." | posted 2026-12-16 | motion-geometry |
 | manifestation-law-of-attraction-for-beginners.md | "Most people quit manifesting in week one. Here's why." | posted 2026-12-16 | motion-geometry |
+
+## Daily round 2026-12-17 (Thursday: repeats, oldest TikTok first: the 2026-11-25 round)
+
+2 Clarity posts today (Picks had 2 plus the Movement video; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No voiceover: ElevenLabs was under the
+20,000-credit floor (18,725 left), so both carry the music bed only. motion-geometry (bagua for feng shui, chakras for reiki), AI label seen off before
+posting. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-26 round (gift ideas, Human Design) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| feng-shui-basics-for-beginners.md | "A hanging crystal splits sunlight into moving spots of color." | posted 2026-12-17 | motion-geometry |
+| reiki-self-healing-for-beginners.md | "Know the Reiki levels before you sign up for a class." | posted 2026-12-17 | motion-geometry |
