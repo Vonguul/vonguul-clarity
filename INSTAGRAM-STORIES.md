@@ -726,3 +726,15 @@ shows 6 segments, all from today (Movement first, the aura Story is the last seg
 | aura-reading-cleansing-for-beginners.md | posted 2026-12-17 | "Practice before judging" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: candle magic (2026-11-25), then the 2026-11-26 round onward.
+
+## Daily round 2026-12-18 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows 5 segments, all from today (the I Ching Story is the last segment; both opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| candle-magic-for-beginners.md | posted 2026-12-18 | "Dressing is optional" | still (motion last frame) |
+| i-ching-for-beginners.md | posted 2026-12-18 | "Coins or cards?" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: sacred geometry (2026-11-26), then the 2026-11-27 round onward.

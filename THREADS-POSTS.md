@@ -748,3 +748,15 @@ Verified once each on the @offbahr profile. (Picks' 2 posts and the Thursday Mov
 | sage-smudging-energy-cleansing.md | posted 2026-12-17 (linked, `?src=instagram`), fresh angle: no open flame in an apartment or dorm? a smoke-free spray isn't a lesser version; the point is deliberately clearing a space (clean, open a window, start fresh); no evidence it removes negative energy, the ritual marks a change | Spiritual Threads (community) |
 
 Every listed Clarity article has at least one Threads post. Next oldest: sound healing (2026-11-25), then the 2026-11-26 round (numerology, oracle cards) onward.
+
+## Daily round 2026-12-18 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.) The numerology post first came to 401
+characters; it was retyped shorter (388) before Post.
+
+| Article | Threads post | Topic |
+|---|---|---|
+| sound-healing-singing-bowls-for-beginners.md | posted 2026-12-18 (linked, `?src=instagram`), fresh angle: a bowl set flat on a hard table deadens its own tone; a cushion ring sized to the base lets it ring, often the difference between a dull and a sustained sound; a pleasant sound that can help you settle, not a cure | Sound Healing |
+| numerology-for-beginners.md | posted 2026-12-18 (linked, `?src=instagram`), fresh angle: angel numbers (111, 444) are a newer idea, not classical numerology; no evidence sequences carry messages, noticing them more is an attention effect; a deck as a daily reflection prompt | Numerology |
+
+Every listed Clarity article has at least one Threads post. Next oldest: oracle cards (2026-11-26), then the 2026-11-27 round onward.

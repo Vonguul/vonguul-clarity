@@ -755,3 +755,15 @@ Next oldest: the 2026-11-26 round (gift ideas, Human Design) onward.
 |---|---|---|---|
 | feng-shui-basics-for-beginners.md | "A hanging crystal splits sunlight into moving spots of color." | posted 2026-12-17 | motion-geometry |
 | reiki-self-healing-for-beginners.md | "Know the Reiki levels before you sign up for a class." | posted 2026-12-17 | motion-geometry |
+
+## Daily round 2026-12-18 (Friday: repeats, oldest TikTok first: the 2026-11-26 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No info post (queue empty) and no voiceover: ElevenLabs had only
+1,186 credits left this month, under the 20,000 floor, so both carry the music bed only. motion-geometry (zodiac wheel for gift ideas, bagua for Human
+Design), AI label seen off before posting. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-27 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| gift-ideas-tarot-astrology-human-design.md | "Gift for the skeptic: binoculars that show the real moon." | posted 2026-12-18 | motion-geometry |
+| human-design-101-free-chart.md | "Human Design journals come by Type. Check yours first." | posted 2026-12-18 | motion-geometry |
