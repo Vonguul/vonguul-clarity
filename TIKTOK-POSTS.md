@@ -767,3 +767,15 @@ Next oldest: the 2026-11-27 round onward.
 |---|---|---|---|
 | gift-ideas-tarot-astrology-human-design.md | "Gift for the skeptic: binoculars that show the real moon." | posted 2026-12-18 | motion-geometry |
 | human-design-101-free-chart.md | "Human Design journals come by Type. Check yours first." | posted 2026-12-18 | motion-geometry |
+
+## Daily round 2026-12-19 (Saturday: repeats, oldest TikTok first: the 2026-11-27 round)
+
+2 Clarity posts today (Picks had 2 plus the Movement video; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No voiceover: ElevenLabs had only 1,186
+credits left this month, under the 20,000 floor, so both carry the music bed only. motion-geometry (flower of life for runes, tree of life for
+Akashic records), AI label read as off before posting. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-28 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| runes-for-beginners.md | "Learn the 24 symbols before you draw a single rune." | posted 2026-12-19 | motion-geometry |
+| akashic-records-for-beginners.md | "Some teachers read the Akashic Records for now, not past lives." | posted 2026-12-19 | motion-geometry |

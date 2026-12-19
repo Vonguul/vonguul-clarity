@@ -760,3 +760,14 @@ characters; it was retyped shorter (388) before Post.
 | numerology-for-beginners.md | posted 2026-12-18 (linked, `?src=instagram`), fresh angle: angel numbers (111, 444) are a newer idea, not classical numerology; no evidence sequences carry messages, noticing them more is an attention effect; a deck as a daily reflection prompt | Numerology |
 
 Every listed Clarity article has at least one Threads post. Next oldest: oracle cards (2026-11-26), then the 2026-11-27 round onward.
+
+## Daily round 2026-12-19 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts and the Saturday Movement post are logged in `../vonguul-picks/`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| oracle-cards-for-beginners.md | posted 2026-12-19 (linked, `?src=instagram`), fresh angle: no fixed 78-card system to memorize; each deck's booklet is the reference, so it's usable on day one; often suggested as a gentler start to card-based reflection; prompts, not predictions | Oracle Cards |
+| shadow-work-journaling-for-beginners.md | posted 2026-12-19 (linked, `?src=instagram`), fresh angle: people buy a deep workbook, do one heavy session and stop; a few minutes of prompts a day is easier to keep up; reflection, not therapy, take bigger things to a licensed therapist | Shadow Work |
+
+Every listed Clarity article has at least one Threads post. Next oldest: runes (2026-11-27), then the 2026-11-28 round onward.

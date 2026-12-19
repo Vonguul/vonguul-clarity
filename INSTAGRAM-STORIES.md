@@ -738,3 +738,15 @@ shows 5 segments, all from today (the I Ching Story is the last segment; both op
 | i-ching-for-beginners.md | posted 2026-12-18 | "Coins or cards?" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: sacred geometry (2026-11-26), then the 2026-11-27 round onward.
+
+## Daily round 2026-12-19 (repeats, oldest Story first)
+
+Picks' 3 Stories and the Movement Story are in `../vonguul-picks/` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows 6 segments, all from today (both opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| sacred-geometry-for-beginners.md | posted 2026-12-19 | "Look it up, don't reread" | still (motion last frame) |
+| astrology-for-beginners.md | posted 2026-12-19 | "Think with it, not by it" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: lucid dreaming (2026-11-27), then the 2026-11-28 round onward.
