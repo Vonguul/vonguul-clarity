@@ -779,3 +779,15 @@ Next oldest: the 2026-11-28 round onward.
 |---|---|---|---|
 | runes-for-beginners.md | "Learn the 24 symbols before you draw a single rune." | posted 2026-12-19 | motion-geometry |
 | akashic-records-for-beginners.md | "Some teachers read the Akashic Records for now, not past lives." | posted 2026-12-19 | motion-geometry |
+
+## Daily round 2026-12-20 (Sunday: repeats, oldest TikTok first: the 2026-11-28 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No voiceover: ElevenLabs had only 1,186 credits left this month,
+under the 20,000 floor, so both carry the music bed only. motion-geometry, AI label read as off before posting. No TikTok sound added, Now / Everyone.
+Both listed once in TikTok Studio's content list.
+Next oldest: hermetic principles, astral projection (2026-11-29), then the 2026-11-30 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| aura-reading-cleansing-for-beginners.md | "Aura reading is a practice, not a gift you have or don't." | posted 2026-12-20 | motion-geometry |
+| candle-magic-for-beginners.md | "Snuff it, don't blow it out." | posted 2026-12-20 | motion-geometry |

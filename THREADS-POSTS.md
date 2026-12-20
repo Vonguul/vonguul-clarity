@@ -771,3 +771,15 @@ Verified once each on the @offbahr profile. (Picks' 2 posts and the Saturday Mov
 | shadow-work-journaling-for-beginners.md | posted 2026-12-19 (linked, `?src=instagram`), fresh angle: people buy a deep workbook, do one heavy session and stop; a few minutes of prompts a day is easier to keep up; reflection, not therapy, take bigger things to a licensed therapist | Shadow Work |
 
 Every listed Clarity article has at least one Threads post. Next oldest: runes (2026-11-27), then the 2026-11-28 round onward.
+
+## Daily round 2026-12-20 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.) The Akashic post first came to 413
+characters; it was retyped shorter (377) before Post.
+
+| Article | Threads post | Topic |
+|---|---|---|
+| runes-for-beginners.md | posted 2026-12-20 (linked, `?src=instagram`), fresh angle: a traditional set has 25 stones, the 25th blank for the unknowable; a set missing it or never mentioning it usually means the maker didn't look closely at the tradition; divination with stones is largely modern, a reflection tool | Runes |
+| akashic-records-for-beginners.md | posted 2026-12-20 (linked, `?src=instagram`), fresh angle: knowing what to do is the hard part; a guide built on guided meditations and prayers gives a first exercise, not just theory; methods differ between teachers, nothing verified outside the belief system | Spirituality |
+
+Every listed Clarity article has at least one Threads post. Next oldest: aura reading (2026-11-28), then the 2026-11-29 round onward.

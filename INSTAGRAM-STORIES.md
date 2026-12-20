@@ -750,3 +750,15 @@ shows 6 segments, all from today (both opened and checked).
 | astrology-for-beginners.md | posted 2026-12-19 | "Think with it, not by it" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: lucid dreaming (2026-11-27), then the 2026-11-28 round onward.
+
+## Daily round 2026-12-20 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows both (manifestation first of today's 5, lucid dreaming second; both opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| manifestation-law-of-attraction-for-beginners.md | posted 2026-12-20 | "Plan when, not just what" | still (motion last frame) |
+| lucid-dreaming-getting-started.md | posted 2026-12-20 | "Try a reality check" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: moon phases (2026-11-28), then the 2026-11-29 round onward.
