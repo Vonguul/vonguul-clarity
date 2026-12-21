@@ -762,3 +762,15 @@ shows both (manifestation first of today's 5, lucid dreaming second; both opened
 | lucid-dreaming-getting-started.md | posted 2026-12-20 | "Try a reality check" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: moon phases (2026-11-28), then the 2026-11-29 round onward.
+
+## Daily round 2026-12-21 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows both among today's 5 (moon second, gift guide fourth; both opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| moon-phases-lunar-rituals-for-beginners.md | posted 2026-12-21 | "See the real moon" | still (motion last frame) |
+| gift-ideas-tarot-astrology-human-design.md | posted 2026-12-21 | "Skip the duplicate deck" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: pendulum boards (2026-11-29), then the 2026-11-30 round onward.

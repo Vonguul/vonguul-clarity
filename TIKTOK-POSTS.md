@@ -791,3 +791,15 @@ Next oldest: hermetic principles, astral projection (2026-11-29), then the 2026-
 |---|---|---|---|
 | aura-reading-cleansing-for-beginners.md | "Aura reading is a practice, not a gift you have or don't." | posted 2026-12-20 | motion-geometry |
 | candle-magic-for-beginners.md | "Snuff it, don't blow it out." | posted 2026-12-20 | motion-geometry |
+
+## Daily round 2026-12-21 (Monday: repeats, oldest TikTok first: the 2026-11-29 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No info post (queue empty) and no voiceover: ElevenLabs had only
+1,157 credits left this month, under the 20,000 floor, so both carry the music bed only. motion-geometry (metatron for the Kybalion, merkaba for astral
+projection), AI label read as off before posting. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: the 2026-11-30 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| hermetic-principles-the-kybalion.md | "Cheap Kybalion reprints can be missing whole sections." | posted 2026-12-21 | motion-geometry |
+| astral-projection-getting-started.md | "Astral projection starts with free energy work, not a course." | posted 2026-12-21 | motion-geometry |

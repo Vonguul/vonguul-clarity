@@ -783,3 +783,14 @@ characters; it was retyped shorter (377) before Post.
 | akashic-records-for-beginners.md | posted 2026-12-20 (linked, `?src=instagram`), fresh angle: knowing what to do is the hard part; a guide built on guided meditations and prayers gives a first exercise, not just theory; methods differ between teachers, nothing verified outside the belief system | Spirituality |
 
 Every listed Clarity article has at least one Threads post. Next oldest: aura reading (2026-11-28), then the 2026-11-29 round onward.
+
+## Daily round 2026-12-21 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.)
+
+| Article | Threads post | Topic |
+|---|---|---|
+| aura-reading-cleansing-for-beginners.md | posted 2026-12-21 (linked, `?src=instagram`), fresh angle: read two authors on the same technique; what both describe (soft focus, dim light, plain background) is the shared part, the rest is often one author's own approach; nothing can measure an aura, reflection not proof | Spirituality |
+| candle-magic-for-beginners.md | posted 2026-12-21 (linked, `?src=instagram`), fresh angle: beginners stack every layer at once (colors, oils, carving, moon phase, weekday); timing is a layer for once color, intention and fire safety feel comfortable; focusing an intention, not a proven effect | Spirituality |
+
+Every listed Clarity article has at least one Threads post. Next oldest: I Ching (2026-11-29), then the 2026-11-30 round onward.
