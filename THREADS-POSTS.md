@@ -794,3 +794,15 @@ Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-p
 | candle-magic-for-beginners.md | posted 2026-12-21 (linked, `?src=instagram`), fresh angle: beginners stack every layer at once (colors, oils, carving, moon phase, weekday); timing is a layer for once color, intention and fire safety feel comfortable; focusing an intention, not a proven effect | Spirituality |
 
 Every listed Clarity article has at least one Threads post. Next oldest: I Ching (2026-11-29), then the 2026-11-30 round onward.
+
+## Daily round 2026-12-22 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts and the Tuesday Movement post are logged in `../vonguul-picks/`.) The I Ching post first
+came to 405 characters; it was retyped shorter (396) before Post.
+
+| Article | Threads post | Topic |
+|---|---|---|
+| i-ching-for-beginners.md | posted 2026-12-22 (linked, `?src=instagram`), fresh angle: the Wilhelm/Baynes translation is dense and not a how-to; keep a step-by-step guide open next to it for the coin tosses and hexagrams, the old text stays the main read; a prompt for reflection, not a forecast | Spirituality |
+| sacred-geometry-for-beginners.md | posted 2026-12-22 (linked, `?src=instagram`), fresh angle: learn four names first (Seed of Life, Flower of Life, Metatron's Cube, golden spiral) so a book or crystal grid is readable, not just pretty; the shapes are math, the meaning is up to people | Sacred Geometry |
+
+Every listed Clarity article has at least one Threads post. Next oldest: astrology (2026-11-30), then the 2026-12-01 round onward.

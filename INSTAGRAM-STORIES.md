@@ -774,3 +774,15 @@ shows both among today's 5 (moon second, gift guide fourth; both opened and chec
 | gift-ideas-tarot-astrology-human-design.md | posted 2026-12-21 | "Skip the duplicate deck" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: pendulum boards (2026-11-29), then the 2026-11-30 round onward.
+
+## Daily round 2026-12-22 (repeats, oldest Story first)
+
+Picks' 3 Stories and the Movement Story are in `../vonguul-picks/` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows both among today's 6 (pendulum third, Kabbalah fifth; both opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| pendulum-boards-mats-charts.md | posted 2026-12-22 | "Board and pendulum sets" | still (motion last frame) |
+| kabbalah-for-beginners.md | posted 2026-12-22 | "Letters as numbers" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: Human Design (2026-11-30), then the 2026-12-01 round onward.

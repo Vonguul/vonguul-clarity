@@ -803,3 +803,15 @@ Next oldest: the 2026-11-30 round onward.
 |---|---|---|---|
 | hermetic-principles-the-kybalion.md | "Cheap Kybalion reprints can be missing whole sections." | posted 2026-12-21 | motion-geometry |
 | astral-projection-getting-started.md | "Astral projection starts with free energy work, not a course." | posted 2026-12-21 | motion-geometry |
+
+## Daily round 2026-12-22 (Tuesday: repeats, oldest TikTok first: Kabbalah, then the 2026-12-01 round)
+
+2 Clarity posts today (Picks had 2 plus the Movement video; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No voiceover: ElevenLabs had only 1,098
+credits left this month, under the 20,000 floor, so both carry the music bed only. motion-geometry (tree of life for Kabbalah, vesica for manipulation
+tactics), AI label seen off before posting. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: meditation (2026-12-01), then the 2026-12-02 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| kabbalah-for-beginners.md | "Gematria is Kabbalah's own numerology." | posted 2026-12-22 | motion-geometry |
+| recognizing-manipulation-tactics.md | "One broken promise is data. Three is a pattern." | posted 2026-12-22 | motion-geometry |
