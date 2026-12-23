@@ -815,3 +815,16 @@ Next oldest: meditation (2026-12-01), then the 2026-12-02 round onward.
 |---|---|---|---|
 | kabbalah-for-beginners.md | "Gematria is Kabbalah's own numerology." | posted 2026-12-22 | motion-geometry |
 | recognizing-manipulation-tactics.md | "One broken promise is data. Three is a pattern." | posted 2026-12-22 | motion-geometry |
+
+## Daily round 2026-12-23 (Wednesday: repeats, oldest TikTok first: meditation, then the 2026-12-02 round)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No info post (queue empty) and no voiceover: ElevenLabs had only
+1,087 credits left this month, under the 20,000 floor, so both carry the music bed only. motion-geometry (flower of life for meditation, merkaba for
+oracle cards), AI label seen off before posting. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list (oracle cards
+still "Content under review" at check time). The oracle video also went to Pinterest (batch 149).
+Next oldest: shadow work (2026-12-02), then the 2026-12-03 round (flameless candles, telescope) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| meditation-for-beginners.md | "Restless hands? Count your breaths on 108 beads." | posted 2026-12-23 | motion-geometry |
+| oracle-cards-for-beginners.md | "No 78 meanings to learn. Use an oracle deck on day one." | posted 2026-12-23 | motion-geometry |

@@ -806,3 +806,15 @@ came to 405 characters; it was retyped shorter (396) before Post.
 | sacred-geometry-for-beginners.md | posted 2026-12-22 (linked, `?src=instagram`), fresh angle: learn four names first (Seed of Life, Flower of Life, Metatron's Cube, golden spiral) so a book or crystal grid is readable, not just pretty; the shapes are math, the meaning is up to people | Sacred Geometry |
 
 Every listed Clarity article has at least one Threads post. Next oldest: astrology (2026-11-30), then the 2026-12-01 round onward.
+
+## Daily round 2026-12-23 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts are in `../vonguul-picks/THREADS-POSTS.md`.) Both drafts first came out over 400
+characters (411 and 405) and were retyped shorter (394 and 397) before Post.
+
+| Article | Threads post | Topic |
+|---|---|---|
+| astrology-for-beginners.md | posted 2026-12-23 (linked, `?src=instagram`), fresh angle: find your birth time before buying a book; a free full chart needs exact date, time and place and every book refers back to it; studies haven't shown charts beat chance, something to think with | Astrology |
+| human-design-101-free-chart.md | posted 2026-12-23 (linked, `?src=instagram`), fresh angle: judge a book by what it promises; "a framework to test" is worth reading, "your ideal partner and career" is a prompt at best; not validated science, a chart can suggest a question, not answer it | Human Design |
+
+Every listed Clarity article has at least one Threads post. Next oldest: gift ideas (2026-12-01), then the 2026-12-02 round (pendulum boards, Kabbalah) onward.

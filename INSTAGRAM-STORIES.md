@@ -786,3 +786,15 @@ shows both among today's 6 (pendulum third, Kabbalah fifth; both opened and chec
 | kabbalah-for-beginners.md | posted 2026-12-22 | "Letters as numbers" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: Human Design (2026-11-30), then the 2026-12-01 round onward.
+
+## Daily round 2026-12-23 (repeats, oldest Story first)
+
+Picks' 3 Stories are in `../vonguul-picks/INSTAGRAM-STORIES.md` (same process notes). Both moved to the Planner; instagram.com/stories/offbahr/
+shows both among today's 5 (Human Design fourth, manipulation tactics fifth; both opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| human-design-101-free-chart.md | posted 2026-12-23 | "Judge books by claims" | still (motion last frame) |
+| recognizing-manipulation-tactics.md | posted 2026-12-23 | "Spot forced teaming" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: astral projection (2026-12-01), then the 2026-12-02 round onward.
