@@ -37,15 +37,15 @@ products:
   - name: "TERDEWE Acrylic Crystal Display Stands, 12 Pieces in 3 Sizes"
     asin: "B0BJQPP5MD"
     image: "/images/products/terdewe-crystal-stands-1.jpg"
-    note: "Clear three-prong stands, four each in three sizes, for showing a handful of larger pieces on a shelf. They're the simplest way to display a few stones without committing to furniture. Sold by the maker, 4.8 stars from over 800 reviews."
+    note: "Clear three-prong stands, four each in three sizes, for showing a handful of larger pieces on a shelf. They're the simplest way to display a few stones without committing to furniture. Sold by the maker."
   - name: "Rock Collection Display Case, 36 Grid"
     asin: "B0CQS44XCL"
     image: "/images/products/rock-case-36-grid-1.jpg"
-    note: "A wooden case with a clear cover and adjustable dividers, about 13 by 9 inches and 1.6 inches deep, so it suits small tumbled stones rather than big clusters. It comes with a small gem handbook, gloves and a magnifying glass. Sold by a small marketplace seller, 4.6 stars from over 450 reviews."
+    note: "A wooden case with a clear cover and adjustable dividers, about 13 by 9 inches and 1.6 inches deep, so it suits small tumbled stones rather than big clusters. It comes with a small gem handbook, gloves and a magnifying glass. Sold by a small marketplace seller."
   - name: "Ella & Emma Wooden Crescent Moon Shelf"
     asin: "B08ZM4T8JR"
     image: "/images/products/ella-emma-moon-shelf-1.jpg"
-    note: "A round black pine wall shelf, 13.5 inches across and 3.5 inches deep, with five small ledges. This one is purely about looks, and the ledges limit how much it can hold. Sold by a small marketplace seller, 4.6 stars from over 1,500 reviews."
+    note: "A round black pine wall shelf, 13.5 inches across and 3.5 inches deep, with five small ledges. This one is purely about looks, and the ledges limit how much it can hold. Sold by a small marketplace seller."
 ---
 
 Crystals are one of the cheapest metaphysical practices to actually try — a single tumbled stone costs a few dollars, and there's no course, app, or ongoing subscription required to get started. The two real questions are which stones to start with, and how to think about what "using" a crystal actually means.

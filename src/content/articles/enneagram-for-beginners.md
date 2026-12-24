@@ -14,19 +14,19 @@ products:
   - name: "The Road Back to You — Ian Morgan Cron and Suzanne Stabile"
     asin: "0830846190"
     image: "/images/products/road-back-to-you-1.jpg"
-    note: "The lead pick and the most-read introduction: a chapter per type, written in a warm, story-led style. It comes from a Christian publisher and frames growth partly in spiritual terms, which some readers will want to know first. Sold by Amazon, 4.7 stars from about 13,300 reviews."
+    note: "The lead pick and the most-read introduction: a chapter per type, written in a warm, story-led style. It comes from a Christian publisher and frames growth partly in spiritual terms, which some readers will want to know first. Sold by Amazon."
   - name: "The Wisdom of the Enneagram — Don Richard Riso and Russ Hudson"
     asin: "0553378201"
     image: "/images/products/wisdom-of-the-enneagram-1.jpg"
-    note: "The in-depth book, and the one most later writers build on. It describes each type at healthy, average and unhealthy levels, which makes it more useful for noticing patterns than a single label. Sold by Amazon, 4.7 stars from about 3,300 reviews."
+    note: "The in-depth book, and the one most later writers build on. It describes each type at healthy, average and unhealthy levels, which makes it more useful for noticing patterns than a single label. Sold by Amazon."
   - name: "The Essential Enneagram — David Daniels and Virginia Price"
     asin: "0061713163"
     image: "/images/products/essential-enneagram-1.jpg"
-    note: "The short, practical one: a self-typing guide built around reading nine paragraphs and picking the one that fits. Its cover calls the test 'scientifically determined'; that's a stronger claim than the research supports. Sold by Amazon, 4.5 stars from about 1,700 reviews."
+    note: "The short, practical one: a self-typing guide built around reading nine paragraphs and picking the one that fits. Its cover calls the test 'scientifically determined'; that's a stronger claim than the research supports. Sold by Amazon."
   - name: "Personality Types: Using the Enneagram for Self-Discovery — Don Richard Riso and Russ Hudson"
     asin: "0395798671"
     image: "/images/products/personality-types-riso-hudson-1.jpg"
-    note: "Riso and Hudson's earlier, more technical book, covering the levels of development within each type in more detail. For readers who finish The Wisdom of the Enneagram and want more. Sold by Amazon, 4.7 stars from about 1,100 reviews."
+    note: "Riso and Hudson's earlier, more technical book, covering the levels of development within each type in more detail. For readers who finish The Wisdom of the Enneagram and want more. Sold by Amazon."
 ---
 
 The Enneagram sorts personality into nine types, each built around a core motivation: what a person most wants, and what they most want to avoid. Its appeal is that it describes *why* people do things, not only what they do. That makes it a good vocabulary for noticing your own habits. It is not a scientific measurement of who you are.

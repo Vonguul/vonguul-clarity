@@ -29,7 +29,7 @@ products:
   - name: "Numerology: A Complete Guide to Understanding and Using Your Numbers of Destiny — Hans Decoz"
     asin: "039952732X"
     image: "/images/products/decoz-numerology-1.jpg"
-    note: "A well-reviewed modern guide, published under the Key to Your Inner Self title, that walks through the numbers of a name and birth date in detail. It's a good second book if the beginner guide made sense and you want one author's full method. Like the others here, it describes a symbolic system, not a measurable one."
+    note: "A modern guide, published under the Key to Your Inner Self title, that walks through the numbers of a name and birth date in detail. It's a good second book if the beginner guide made sense and you want one author's full method. Like the others here, it describes a symbolic system, not a measurable one."
   - name: "The Angel Numbers Deck — Mystic Michaela"
     asin: "1507223544"
     image: "/images/products/angel-numbers-deck-1.jpg"

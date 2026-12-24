@@ -29,7 +29,7 @@ products:
   - name: "CAGIE Lined Hardcover Journal, A5 (Moon and Stars Cover)"
     asin: "B0967ZVMPK"
     image: "/images/products/cagie-dream-journal-1.jpg"
-    note: "The no-structure alternative: a plain lined A5 hardcover with a pen loop, an elastic band and a ribbon marker, and a moon-and-stars cover that makes it easy to find on a nightstand. Some people find a blank page faster to write in half-awake than a guided diary with fields to fill. Ships from Amazon, 4.7 stars from about 3,700 reviews."
+    note: "The no-structure alternative: a plain lined A5 hardcover with a pen loop, an elastic band and a ribbon marker, and a moon-and-stars cover that makes it easy to find on a nightstand. Some people find a blank page faster to write in half-awake than a guided diary with fields to fill. Ships from Amazon."
   - name: "Llewellyn's Complete Book of Lucid Dreaming — Clare R. R. Johnson (Kindle Edition)"
     asin: "B01N5RVXTF"
     image: "/images/products/johnson-llewellyns-lucid-dreaming-1.jpg"

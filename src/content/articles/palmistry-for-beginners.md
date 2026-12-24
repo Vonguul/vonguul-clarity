@@ -14,19 +14,19 @@ products:
   - name: "Palm Reading for Beginners — Richard Webster"
     asin: "1567187919"
     image: "/images/products/palm-reading-for-beginners-webster-1.jpg"
-    note: "The lead pick, from Llewellyn's For Beginners series: a 240-page paperback that takes you from hand shape to the major and minor lines. Like most books on the subject, it presents palmistry as able to tell you about personality and future, so read it for method. Sold by Amazon, 4.5 stars from about 650 reviews."
+    note: "The lead pick, from Llewellyn's For Beginners series: a 240-page paperback that takes you from hand shape to the major and minor lines. Like most books on the subject, it presents palmistry as able to tell you about personality and future, so read it for method. Sold by Amazon."
   - name: "A Little Bit of Palmistry — Cassandra Eason"
     asin: "1454963085"
     image: "/images/products/little-bit-of-palmistry-1.jpg"
-    note: "A 128-page hardcover introduction to the hand's shape and the main lines, small enough to keep beside you while you look at a palm. A good gift-size first book. Sold by Amazon, 4.7 stars from about 1,700 reviews."
+    note: "A 128-page hardcover introduction to the hand's shape and the main lines, small enough to keep beside you while you look at a palm. A good gift-size first book. Sold by Amazon."
   - name: "Palmistry: Apprentice to Pro in 24 Hours — Johnny Fincham"
     asin: "1846940478"
     image: "/images/products/palmistry-apprentice-to-pro-1.jpg"
-    note: "A modern, stripped-down approach: Fincham drops the astrological symbolism that older books lean on and reduces the practice to a ten-point technique, with a section on fingerprint patterns. Its description calls this 'scientific', which is a stretch; the method is still interpretation. Sold by Amazon, 4.5 stars from about 280 reviews."
+    note: "A modern, stripped-down approach: Fincham drops the astrological symbolism that older books lean on and reduces the practice to a ten-point technique, with a section on fingerprint patterns. Its description calls this 'scientific', which is a stretch; the method is still interpretation. Sold by Amazon."
   - name: "The Art and Science of Hand Reading — Ellen Goldberg and Dorian Bergen"
     asin: "162055108X"
     image: "/images/products/art-science-hand-reading-1.jpg"
-    note: "The in-depth reference: a 544-page illustrated hardcover on classical hand reading. Too much for a first book, but the one to keep if palmistry holds your interest. Sold by Amazon, 4.8 stars from about 1,000 reviews."
+    note: "The in-depth reference: a 544-page illustrated hardcover on classical hand reading. Too much for a first book, but the one to keep if palmistry holds your interest. Sold by Amazon."
 ---
 
 Palmistry, or hand reading, interprets the shape of the hand, the fingers and the lines of the palm. It needs less equipment than almost any practice on this site: you already carry the material with you.

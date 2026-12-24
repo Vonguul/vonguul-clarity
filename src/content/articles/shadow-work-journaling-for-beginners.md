@@ -33,11 +33,11 @@ products:
   - name: "Leuchtturm1917 A5 Hardcover Notebook, Numbered Pages"
     asin: "B002CV5H4Y"
     image: "/images/products/leuchtturm1917-a5-notebook-1.jpg"
-    note: "For when you outgrow the workbook prompts: 251 numbered pages and a blank table of contents, so you can index entries and find an old one months later. It lies flat, the paper resists bleed-through, and it has two ribbon markers. This listing is the squared (grid) version; other rulings are sold separately. Ships from Amazon, 4.8 stars from about 19,000 reviews."
+    note: "For when you outgrow the workbook prompts: 251 numbered pages and a blank table of contents, so you can index entries and find an old one months later. It lies flat, the paper resists bleed-through, and it has two ribbon markers. This listing is the squared (grid) version; other rulings are sold separately. Ships from Amazon."
   - name: "Sakura Pigma Micron Fineliner Pens, 6-Pack"
     asin: "B0008G8G8Y"
     image: "/images/products/sakura-pigma-micron-6pack-1.jpg"
-    note: "Six black archival pens in point sizes from 0.20 to 0.50 mm. The ink is waterproof and fade-resistant and doesn't bleed, which matters for a journal you mean to reread. Ships from Amazon, 4.8 stars from about 62,000 reviews."
+    note: "Six black archival pens in point sizes from 0.20 to 0.50 mm. The ink is waterproof and fade-resistant and doesn't bleed, which matters for a journal you mean to reread. Ships from Amazon."
 ---
 
 Shadow work comes from a real psychological concept, not internet self-help language — Carl Jung used "the shadow" to describe the parts of a person's personality they unconsciously reject, suppress, or refuse to acknowledge, often because those parts conflict with how they see themselves. Shadow work, as a practice, means deliberately examining those hidden or denied parts instead of continuing to avoid them.
