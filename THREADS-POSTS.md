@@ -818,3 +818,14 @@ characters (411 and 405) and were retyped shorter (394 and 397) before Post.
 | human-design-101-free-chart.md | posted 2026-12-23 (linked, `?src=instagram`), fresh angle: judge a book by what it promises; "a framework to test" is worth reading, "your ideal partner and career" is a prompt at best; not validated science, a chart can suggest a question, not answer it | Human Design |
 
 Every listed Clarity article has at least one Threads post. Next oldest: gift ideas (2026-12-01), then the 2026-12-02 round (pendulum boards, Kabbalah) onward.
+
+## Daily round 2026-12-24 (fresh angles, oldest thread first)
+
+Verified once each on the @offbahr profile. (Picks' 2 posts and the Thursday Movement post are logged in `../vonguul-picks/`.) 389 and 367 characters.
+
+| Article | Threads post | Topic |
+|---|---|---|
+| gift-ideas-tarot-astrology-human-design.md | posted 2026-12-24 (linked, `?src=instagram`), fresh angle: buying for someone into Human Design, find out which teacher they follow before picking a book; brand new to it, send a free chart site instead; no evidence it predicts anything, a tool for reflection | Human Design |
+| pendulum-boards-mats-charts.md | posted 2026-12-24 (linked, `?src=instagram`), fresh angle: one pendulum lives in a pouch, three or more tangle, so hang them; a board doesn't make it more accurate, the swing comes from your own hand, a way to notice what you already lean toward | Pendulum Divination |
+
+Every listed Clarity article has at least one Threads post. Next oldest: Kabbalah (2026-12-02), then the 2026-12-03 round (manipulation tactics, flameless candles) onward.

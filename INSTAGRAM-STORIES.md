@@ -798,3 +798,15 @@ shows both among today's 5 (Human Design fourth, manipulation tactics fifth; bot
 | recognizing-manipulation-tactics.md | posted 2026-12-23 | "Spot forced teaming" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: astral projection (2026-12-01), then the 2026-12-02 round onward.
+
+## Daily round 2026-12-24 (repeats, oldest Story first)
+
+Picks' 3 Stories and the Movement Story are in `../vonguul-picks/` (same process notes). instagram.com/stories/offbahr/ shows both among today's 6
+(astral projection third, numerology fifth; both opened and checked).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| astral-projection-getting-started.md | posted 2026-12-24 | "A 90-day practice plan" | still (motion last frame) |
+| numerology-for-beginners.md | posted 2026-12-24 | "Learn the basics first" | still (motion last frame) |
+
+**Never had a Story yet (0).** Next oldest: sage smudging (2026-12-02), then the 2026-12-03 round onward.

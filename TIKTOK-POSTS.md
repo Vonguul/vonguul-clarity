@@ -828,3 +828,15 @@ Next oldest: shadow work (2026-12-02), then the 2026-12-03 round (flameless cand
 |---|---|---|---|
 | meditation-for-beginners.md | "Restless hands? Count your breaths on 108 beads." | posted 2026-12-23 | motion-geometry |
 | oracle-cards-for-beginners.md | "No 78 meanings to learn. Use an oracle deck on day one." | posted 2026-12-23 | motion-geometry |
+
+## Daily round 2026-12-24 (Thursday: repeats, oldest TikTok first: shadow work, then the 2026-12-03 round)
+
+2 Clarity posts today (Picks had 2 plus the Movement video; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No voiceover: ElevenLabs had only 1,087
+credits left this month, under the 20,000 floor, so both carry the music bed only. motion-geometry (vesica for shadow work, pentagram for flameless
+candles), AI label seen off before posting. No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: telescope (2026-12-03), then tarot decks (2026-12-04) and the 2026-12-05 round onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| shadow-work-journaling-for-beginners.md | "What do you judge most harshly in others? Start there." | posted 2026-12-24 | motion-geometry |
+| flameless-candles-smart-lighting-for-ritual.md | "A row of taper candles, and no wax to clean up." | posted 2026-12-24 | motion-geometry |
