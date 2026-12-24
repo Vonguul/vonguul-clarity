@@ -18,7 +18,7 @@ products:
   - name: "The Modern Witch Tarot Deck"
     asin: "1454938684"
     image: "/images/products/modern-witch-tarot-1.jpg"
-    note: "Lisa Sterle's deck follows the traditional symbols card for card, but sets them in contemporary life with diverse bodies and current fashion. If the century-old costumes of older decks make it hard to see yourself in the cards, this is the fix. Sold by Amazon. Stock was low when checked, with more on the way."
+    note: "Lisa Sterle's deck follows the traditional symbols card for card, but sets them in contemporary life with diverse bodies and current fashion. If the century-old costumes of older decks make it hard to see yourself in the cards, this is the fix. Sold by Amazon."
   - name: "The Wild Unknown Tarot Deck and Guidebook (Keepsake Box)"
     asin: "0062466593"
     image: "/images/products/wild-unknown-tarot-1.jpg"

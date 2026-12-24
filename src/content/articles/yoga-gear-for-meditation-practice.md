@@ -34,7 +34,7 @@ products:
   - name: "Gaiam Yoga Bolster"
     asin: "B0D4LPGRC8"
     image: "/images/products/gaiam-yoga-bolster-1.jpg"
-    note: "A firm rectangular cushion for restorative poses, breathing practice, or lying back over it at the end of a session. It also works as a higher meditation seat. Low stock when checked, with more on the way. Sold by Amazon."
+    note: "A firm rectangular cushion for restorative poses, breathing practice, or lying back over it at the end of a session. It also works as a higher meditation seat. Sold by Amazon."
   - name: "Light on Yoga — B.K.S. Iyengar"
     asin: "0805210318"
     image: "/images/products/light-on-yoga-iyengar-1.jpg"
