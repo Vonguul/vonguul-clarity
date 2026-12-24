@@ -20,7 +20,7 @@ products:
   - name: "The Human Design Guidebook — Cora Maris"
     asin: "B0H1WGS1PB"
     image: "/images/products/human-design-guidebook-1.jpg"
-    note: "Free if you have Kindle Unlimited, otherwise a low-cost paperback. Beginner-focused and well-reviewed (4.8 stars) — a good second read once the basics from the first book have settled in."
+    note: "Free if you have Kindle Unlimited, otherwise a low-cost paperback. Beginner-focused, and a good second read once the basics from the first book have settled in."
   - name: "The Definitive Book of Human Design — Ra Uru Hu & Lynda Bunnell"
     asin: "B01FIWA7IE"
     image: "/images/products/definitive-book-human-design-1.jpg"
@@ -32,15 +32,15 @@ products:
   - name: "Human Design: Discover the Person You Were Born to Be — Chetan Parkyn"
     asin: "1577319419"
     image: "/images/products/parkyn-human-design-book-1.jpg"
-    note: "A general introduction to the system, in a 304-page paperback from New World Library, with 4.7 stars across about 1,200 reviews. It's a fuller read than the Kindle-priced options above. The listing promises a clear picture of your ideal life partner and career, which is more than a self-reflection framework can deliver."
+    note: "A general introduction to the system, in a 304-page paperback from New World Library. It's a fuller read than the Kindle-priced options above. The listing promises a clear picture of your ideal life partner and career, which is more than a self-reflection framework can deliver."
   - name: "How Do You Choose? — Erin Claire Jones"
     asin: "0063412772"
     image: "/images/products/jones-how-do-you-choose-1.jpg"
-    note: "A recent hardcover from HarperOne that applies Human Design to decisions about work and relationships. It's a mainstream, readable take with a smaller review base (about 130) than the older books here. The listing calls the insights 'mind-blowingly accurate,' and that's marketing, not evidence, so use it as a set of prompts for thinking about your choices."
+    note: "A recent hardcover from HarperOne that applies Human Design to decisions about work and relationships. It's a mainstream, readable take, and newer than the other books here. The listing calls the insights 'mind-blowingly accurate,' and that's marketing, not evidence, so use it as a set of prompts for thinking about your choices."
   - name: "The Encyclopedia of Quantum Human Design — Karen Curry Parker"
     asin: "1951694929"
     image: "/images/products/encyclopedia-quantum-hd-1.jpg"
-    note: "Not a beginner book — a 416-page reference from the same author as the low-cost starter pick above, once you're past the basics and want the fuller vocabulary (Types, Authorities, Gates, Channels, Circuits all reframed under her 'Quantum Human Design' system). 4.8 stars across 160 reviews. Priced like the practitioner-grade reference it is, so start with the cheaper books first and only reach for this once you're actually using the terminology regularly."
+    note: "Not a beginner book — a 416-page reference from the same author as the low-cost starter pick above, once you're past the basics and want the fuller vocabulary (Types, Authorities, Gates, Channels, Circuits all reframed under her 'Quantum Human Design' system). Priced like the practitioner-grade reference it is, so start with the cheaper books first and only reach for this once you're actually using the terminology regularly."
 ---
 
 Before anything else: get your actual chart. Everything past this point only makes sense once you know your Type, Strategy, and Authority — buying a book or journal before that is buying instructions for a system you haven't looked up yet.

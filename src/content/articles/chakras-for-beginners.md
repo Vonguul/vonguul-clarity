@@ -14,19 +14,19 @@ products:
   - name: "Wheels of Life: A User's Guide to the Chakra System — Anodea Judith"
     asin: "0875423205"
     image: "/images/products/wheels-of-life-judith-1.jpg"
-    note: "The lead pick and the standard reference, from Llewellyn, in an updated and expanded edition. It walks through each chakra in turn with exercises. Like most books on the subject, it treats the chakras as real energy centers, so read it as a framework. Sold by Amazon, 4.7 stars from about 2,450 reviews."
+    note: "The lead pick and the standard reference, from Llewellyn, in an updated and expanded edition. It walks through each chakra in turn with exercises. Like most books on the subject, it treats the chakras as real energy centers, so read it as a framework. Sold by Amazon."
   - name: "Eastern Body, Western Mind — Anodea Judith"
     asin: "1587612259"
     image: "/images/products/eastern-body-western-mind-1.jpg"
-    note: "The best fit for how this site approaches the subject: Judith maps each chakra onto Western developmental psychology, so the system reads as a way to think about needs, relationships and voice rather than as anatomy. Longer and denser than Wheels of Life. Sold by Amazon, 4.8 stars from about 3,200 reviews."
+    note: "The best fit for how this site approaches the subject: Judith maps each chakra onto Western developmental psychology, so the system reads as a way to think about needs, relationships and voice rather than as anatomy. Longer and denser than Wheels of Life. Sold by Amazon."
   - name: "Chakra Healing: A Beginner's Guide — Margarita Alcantara"
     asin: "1623158281"
     image: "/images/products/chakra-healing-alcantara-1.jpg"
-    note: "The most-reviewed beginner book here, with short chapters, visualizations and exercises for each chakra. Its title and description promise self-healing; treat the exercises as reflection and relaxation practices, not treatment for anything. Sold by Amazon, 4.8 stars from about 28,400 reviews."
+    note: "A beginner book with short chapters, visualizations and exercises for each chakra. Its title and description promise self-healing; treat the exercises as reflection and relaxation practices, not treatment for anything. Sold by Amazon."
   - name: "A Beginner's Guide to the Chakras — Marion McGeough"
     asin: "1493711067"
     image: "/images/products/beginners-guide-chakras-mcgeough-1.jpg"
-    note: "The shortest way in: a slim paperback that goes through the seven chakras one at a time, with their qualities and a simple practice for each. Read it first if the others feel like too much. Sold by Amazon, 4.5 stars from about 2,050 reviews."
+    note: "The shortest way in: a slim paperback that goes through the seven chakras one at a time, with their qualities and a simple practice for each. Read it first if the others feel like too much. Sold by Amazon."
 ---
 
 The chakras are a map of seven points along the body, from the base of the spine to the crown of the head, each linked to an area of life. You'll see them on yoga posters, crystal sets and meditation apps. Used as a checklist for how different parts of your life are going, the map can be a useful prompt. As a claim about anatomy, it doesn't hold up.

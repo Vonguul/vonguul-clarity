@@ -18,7 +18,7 @@ products:
   - name: "Star Pendulum Board, Wooden"
     asin: "B08SKC8W3P"
     image: "/images/products/star-pendulum-board-1.jpg"
-    note: "The most-reviewed pendulum board we found, by a wide margin. A solid wooden board with a star layout, so it holds up far better than a paper printout. A good first board: simple, sturdy, and it works with any pendulum you already own."
+    note: "A solid wooden board with a star layout, so it holds up far better than a paper printout. A good first board: simple, sturdy, and it works with any pendulum you already own."
   - name: "AHANDMAKER Pendulum Board Set with Crystal Pendulum"
     asin: "B0CBVNTKVG"
     image: "/images/products/ahandmaker-pendulum-board-set-1.jpg"

@@ -18,27 +18,27 @@ products:
   - name: "Llewellyn's 2027 Witches' Datebook"
     asin: "0738778206"
     image: "/images/products/llewellyn-2027-witches-datebook-1.jpg"
-    note: "A weekly datebook with the seasonal festivals marked, plus seasonal recipes and room to plan each week. Llewellyn publishes it every year, so the 2027 edition only has a short review history so far: 4.9 stars from about 100 reviews. Sold by Amazon."
+    note: "A weekly datebook with the seasonal festivals marked, plus seasonal recipes and room to plan each week. Llewellyn publishes it every year. Sold by Amazon."
   - name: "Llewellyn's 2027 Daily Planetary Guide"
     asin: "0738778079"
     image: "/images/products/llewellyn-2027-daily-planetary-guide-1.jpg"
-    note: "The astrology-focused planner: daily planetary positions and aspects at a glance, for people who already read a chart and want the year's transits in one place. 4.7 stars from about 50 reviews on the new edition. Sold by Amazon."
+    note: "The astrology-focused planner: daily planetary positions and aspects at a glance, for people who already read a chart and want the year's transits in one place. Sold by Amazon."
   - name: "Llewellyn's 2027 Astrological Calendar"
     asin: "0738778036"
     image: "/images/products/llewellyn-2027-astrological-calendar-1.jpg"
-    note: "A wall calendar version of the same information, with monthly forecasts and illustrated pages. Llewellyn describes it as the world's best-known astrology calendar, and it has been published for decades. 4.5 stars from about 40 reviews on the 2027 edition. Sold by Amazon."
+    note: "A wall calendar version of the same information, with monthly forecasts and illustrated pages. Llewellyn describes it as the world's best-known astrology calendar, and it has been published for decades. Sold by Amazon."
   - name: "Llewellyn's 2027 Witches' Calendar"
     asin: "0738778184"
     image: "/images/products/llewellyn-2027-witches-calendar-1.jpg"
-    note: "The wall-calendar companion to the Witches' Datebook, with moon phases, festivals and an illustration each month. 4.8 stars from about 60 reviews on the new edition. Sold by Amazon."
+    note: "The wall-calendar companion to the Witches' Datebook, with moon phases, festivals and an illustration each month. Sold by Amazon."
   - name: "RED EMBER Moon Phases 2027 Wall Calendar Poster"
     asin: "B0GMTYZPGH"
     image: "/images/products/red-ember-2027-moon-calendar-1.jpg"
-    note: "Every moon phase of 2027 on one tall poster, so the whole year's cycle is visible at a glance. It's as much wall art as calendar. 4.7 stars from over 3,500 reviews, likely including earlier years' editions."
+    note: "Every moon phase of 2027 on one tall poster, so the whole year's cycle is visible at a glance. It's as much wall art as calendar."
   - name: "MICASA PRESS Moonscapes 2027 Wall Calendar"
     asin: "B0GMTL4CTX"
     image: "/images/products/micasa-moonscapes-2027-calendar-1.jpg"
-    note: "A conventional month-per-page wall calendar with a moon photograph for each month, if you want somewhere to write appointments as well. 4.8 stars from about 850 reviews."
+    note: "A conventional month-per-page wall calendar with a moon photograph for each month, if you want somewhere to write appointments as well."
 ---
 
 A new year's planner is one of the easiest ways to build a practice into your days: the seasonal festivals and, in many of them, the moon phases are already marked, so you don't have to look them up each month. For 2027 there are two kinds worth knowing about: datebooks you carry, and wall calendars you glance at.
@@ -49,7 +49,7 @@ If what you want is to track the new and full moons, a free moon-phase calendar 
 
 ## Datebook or wall calendar
 
-A datebook goes everywhere and has room to write, which suits a journaling or intention-setting practice. A wall calendar is for the household: the phases are visible to everyone, and a moon poster doubles as decor. The Llewellyn datebooks and calendars are annual editions published for decades. Their 2027 listings have short review histories because they only went on sale recently.
+A datebook goes everywhere and has room to write, which suits a journaling or intention-setting practice. A wall calendar is for the household: the phases are visible to everyone, and a moon poster doubles as decor. The Llewellyn datebooks and calendars are annual editions published for decades.
 
 ## For astrology, not just the moon
 

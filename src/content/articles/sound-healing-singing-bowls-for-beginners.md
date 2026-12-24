@@ -29,19 +29,19 @@ products:
   - name: "Dharma Store Tibetan Tingsha Cymbals, 6.2 cm"
     asin: "B01FEXQJX4"
     image: "/images/products/dharmastore-tingsha-cymbals-1.jpg"
-    note: "A third kind of sound tool: two small cymbals on a cord, struck together for one clear, long ring. They're used to mark the start and end of a session, where a bowl is played throughout. Small, inexpensive, and with over 1,200 reviews, they're an easy addition once you have a bowl."
+    note: "A third kind of sound tool: two small cymbals on a cord, struck together for one clear, long ring. They're used to mark the start and end of a session, where a bowl is played throughout. Small and inexpensive, they're an easy addition once you have a bowl."
   - name: "CVNC Frosted Crystal Singing Bowl Set of 7 (6 to 12 Inch)"
     asin: "B075V1SZ88"
     image: "/images/products/cvnc-crystal-bowl-set-1.jpg"
-    note: "The big step up, and the most expensive item in this guide. Seven frosted quartz bowls from 6 to 12 inches, each a different note, with two carry bags, suede and rubber mallets and rubber rings to rest them on. Crystal bowls are known for a clear, loud, long tone, which is why sound-bath leaders often use them. The listing labels the bowls by chakra and repeats healing claims; treat those as marketing. 4.6 stars from about 490 reviews, from a third-party seller."
+    note: "The big step up, and the most expensive item in this guide. Seven frosted quartz bowls from 6 to 12 inches, each a different note, with two carry bags, suede and rubber mallets and rubber rings to rest them on. Crystal bowls are known for a clear, loud, long tone, which is why sound-bath leaders often use them. The listing labels the bowls by chakra and repeats healing claims; treat those as marketing. It comes from a third-party seller."
   - name: "Zildjian 12-Inch Traditional Gong and Tabletop Stand"
     asin: "B0002D04VA"
     image: "/images/products/zildjian-12-gong-stand-1.jpg"
-    note: "A gong from a long-established cymbal maker, with a tabletop stand and mallet, so it sits on a shelf or table instead of needing a floor frame. A gong gives a big, swelling wash of sound that bowls can't, and at 12 inches it's sized for a room, not a hall. 4.7 stars from about 300 reviews."
+    note: "A gong from a long-established cymbal maker, with a tabletop stand and mallet, so it sits on a shelf or table instead of needing a floor frame. A gong gives a big, swelling wash of sound that bowls can't, and at 12 inches it's sized for a room, not a hall."
   - name: "Koshi Chime, Aqua (Water) Tuning"
     asin: "B007JUW340"
     image: "/images/products/koshi-chime-aqua-1.jpg"
-    note: "Hand made in France at the foot of the Pyrenees: a bamboo tube with eight tuned metal rods inside, played by gently tilting it. The sound is soft and shimmering, a good contrast to the sustained tone of a bowl. Koshi makes four tunings named after the elements; Aqua uses a pentatonic scale, so every note sounds good together. 4.6 stars from over 800 reviews."
+    note: "Hand made in France at the foot of the Pyrenees: a bamboo tube with eight tuned metal rods inside, played by gently tilting it. The sound is soft and shimmering, a good contrast to the sustained tone of a bowl. Koshi makes four tunings named after the elements; Aqua uses a pentatonic scale, so every note sounds good together."
 ---
 
 Sound healing isn't one practice — a singing bowl and a set of tuning forks work in different ways and get used for different purposes, and neither one replaces the other. A bowl produces a broad, ambient, sustained tone that fills a room and is meant to be listened to; a tuning fork produces one exact, narrow frequency that's meant to be applied more precisely, often close to or on the body.

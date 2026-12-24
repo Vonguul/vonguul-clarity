@@ -28,7 +28,7 @@ products:
   - name: "Atomic Habits — James Clear"
     asin: "0735211299"
     image: "/images/products/clear-atomic-habits-1.jpg"
-    note: "Not a manifestation book, and that's why it's here. It's a widely read, practical guide to making a goal happen through small daily behaviors, with over 149,000 reviews at 4.8 stars. It supplies the follow-through that a journal and a vision board can't. This is the 320-page hardcover."
+    note: "Not a manifestation book, and that's why it's here. It's a widely read, practical guide to making a goal happen through small daily behaviors. It supplies the follow-through that a journal and a vision board can't. This is the 320-page hardcover."
   - name: "Panda Planner Pro Undated Daily Planner (8.5 x 11)"
     asin: "B07CZ4V9JY"
     image: "/images/products/panda-planner-pro-1.jpg"

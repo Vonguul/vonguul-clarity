@@ -24,7 +24,7 @@ products:
   - name: "Aura Reading for Beginners — Richard Webster"
     asin: "1567187986"
     image: "/images/products/webster-aura-reading-1.jpg"
-    note: "A Llewellyn beginner title that covers how to see and read auras, from someone else's approach than the two books above. Reading two methods on the same technique is a good check on how much of a technique is shared and how much is one author's own. The listing showed only one copy in stock."
+    note: "A Llewellyn beginner title that covers how to see and read auras, from someone else's approach than the two books above. Reading two methods on the same technique is a good check on how much of a technique is shared and how much is one author's own."
   - name: "Pachamama Essentials Selenite Wand, 6–8.5 Inches"
     asin: "B09FTKGN52"
     image: "/images/products/pachamama-selenite-wand-1.jpg"
