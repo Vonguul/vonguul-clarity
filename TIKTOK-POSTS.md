@@ -840,3 +840,17 @@ Next oldest: telescope (2026-12-03), then tarot decks (2026-12-04) and the 2026-
 |---|---|---|---|
 | shadow-work-journaling-for-beginners.md | "What do you judge most harshly in others? Start there." | posted 2026-12-24 | motion-geometry |
 | flameless-candles-smart-lighting-for-ritual.md | "A row of taper candles, and no wax to clean up." | posted 2026-12-24 | motion-geometry |
+
+## Daily round 2026-12-25 (Friday: repeats, oldest TikTok first: telescope, tarot decks)
+
+2 Clarity posts today (Picks had 3; they are in `../vonguul-picks/TIKTOK-POSTS.md`). No info post (queue empty) and no voiceover: ElevenLabs still showed
+1,087 credits left, under the 20,000 floor, so both carry the music bed only. motion-geometry (merkaba for tarot decks, zodiac wheel for the telescope),
+AI label seen off before posting. Clarity videos show only the first 3 products in the article, so pick a headline about one of those (tarot was
+re-rendered for this). No TikTok sound added, Now / Everyone. Both listed once in TikTok Studio's content list.
+Next oldest: numerology (2026-11-23), sage smudging and sound healing (2026-11-24), all three missed by the December rotation, then the 2026-12-05 round
+(I Ching, sacred geometry) onward.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| tarot-decks-after-your-first.md | "Animals instead of people: a tarot deck that asks more of you." | posted 2026-12-25 | motion-geometry |
+| telescope-stargazing-for-beginners.md | "Why beginners give up: they couldn't find anything in the sky." | posted 2026-12-25 | motion-geometry |
