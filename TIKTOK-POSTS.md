@@ -854,3 +854,13 @@ Next oldest: numerology (2026-11-23), sage smudging and sound healing (2026-11-2
 |---|---|---|---|
 | tarot-decks-after-your-first.md | "Animals instead of people: a tarot deck that asks more of you." | posted 2026-12-25 | motion-geometry |
 | telescope-stargazing-for-beginners.md | "Why beginners give up: they couldn't find anything in the sky." | posted 2026-12-25 | motion-geometry |
+
+## Daily round 2026-12-26 (Saturday, reduced quota: 1 Clarity video, searched topic: birth charts)
+
+1 Clarity post today (the Movement video and 1 Picks video are in `../vonguul-picks/TIKTOK-POSTS.md`). ElevenLabs voiceover "Dallin" (77 credits,
+12.5 s video). motion-geometry (zodiac wheel), AI label seen off before posting. No TikTok sound added, Now / Everyone. Listed once in TikTok Studio's
+content list.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| astrology-for-beginners.md | "How to read your birth chart: sun, moon and rising signs together, not one at a time." | posted 2026-12-26 | motion-geometry+voice |
