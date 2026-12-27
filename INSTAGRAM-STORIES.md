@@ -810,3 +810,15 @@ Picks' 3 Stories and the Movement Story are in `../vonguul-picks/` (same process
 | numerology-for-beginners.md | posted 2026-12-24 | "Learn the basics first" | still (motion last frame) |
 
 **Never had a Story yet (0).** Next oldest: sage smudging (2026-12-02), then the 2026-12-03 round onward.
+
+## Daily round 2026-12-27 (reduced quota: 1 Story)
+
+Today's Threads post came from `../vonguul-picks/IDEAS-POSTS.md`, so the Story used the article next in line for Threads (Kabbalah). Share to set to
+`offbahr` only (combobox text read before upload and before Share). Link and sticker values confirmed by reading the inputs. Opened and checked on
+instagram.com/stories/offbahr/ with its link sticker (second segment, after the Alignment Zone Story).
+
+| Article | Posted | Link sticker text | Format |
+|---|---|---|---|
+| kabbalah-for-beginners.md | posted 2026-12-27 (repeat) | "Learn the history too" | still (motion last frame) |
+
+**Never had a Story yet (0).** Kabbalah is still next in line for a Clarity Threads article post; give that day's Story a different article.

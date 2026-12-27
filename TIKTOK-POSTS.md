@@ -864,3 +864,12 @@ content list.
 | Article | Title (first line) | Status | Format |
 |---|---|---|---|
 | astrology-for-beginners.md | "How to read your birth chart: sun, moon and rising signs together, not one at a time." | posted 2026-12-26 | motion-geometry+voice |
+
+## Daily round 2026-12-27 (Sunday, reduced quota: 1 Clarity video, searched topic: pendulums)
+
+1 Clarity post today (the Picks video is in `../vonguul-picks/TIKTOK-POSTS.md`). ElevenLabs voiceover "Dallin" (78 credits, 14.1 s video).
+motion-geometry (vesica), AI label seen off before posting. No TikTok sound added, Now / Everyone. Listed once in TikTok Studio's content list.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| pendulum-boards-mats-charts.md | "How to use a pendulum board: find your own yes and no signals first." | posted 2026-12-27 | motion-geometry+voice |
