@@ -873,3 +873,13 @@ motion-geometry (vesica), AI label seen off before posting. No TikTok sound adde
 | Article | Title (first line) | Status | Format |
 |---|---|---|---|
 | pendulum-boards-mats-charts.md | "How to use a pendulum board: find your own yes and no signals first." | posted 2026-12-27 | motion-geometry+voice |
+
+## Daily round 2026-12-28 (Monday, reduced quota: 1 Clarity video, searched topic: pendulum)
+
+1 Clarity post today (the Picks video and this week's search queries are in `../vonguul-picks/TIKTOK-POSTS.md`). "pendulum" was the top Clarity search of
+the last 7 days. ElevenLabs voiceover "Dallin" (76 credits, 10.8 s video). motion-geometry (vesica), AI label seen off before posting. No TikTok sound
+added, Now / Everyone. Listed once in TikTok Studio's content list.
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| pendulum-dowsing-for-beginners.md | "How to use a pendulum: try a necklace and a free printable chart before you buy one." | posted 2026-12-28 | motion-geometry+voice |
