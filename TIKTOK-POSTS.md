@@ -883,3 +883,13 @@ added, Now / Everyone. Listed once in TikTok Studio's content list.
 | Article | Title (first line) | Status | Format |
 |---|---|---|---|
 | pendulum-dowsing-for-beginners.md | "How to use a pendulum: try a necklace and a free printable chart before you buy one." | posted 2026-12-28 | motion-geometry+voice |
+
+## Daily round 2026-12-29 (Tuesday, reduced quota: 1 Clarity video, searched topic: enneagram)
+
+1 Clarity post today (the Movement video and 1 Picks video are in `../vonguul-picks/TIKTOK-POSTS.md`). ElevenLabs voiceover "Dallin" (83 credits, 15.0 s
+video). motion-geometry (enneagram symbol), AI label seen off before posting. No TikTok sound added, Now / Everyone. Listed once in TikTok Studio's content
+list ("Content under review" at check time).
+
+| Article | Title (first line) | Status | Format |
+|---|---|---|---|
+| enneagram-for-beginners.md | "Enneagram types explained: what each one wants and avoids." | posted 2026-12-29 | motion-geometry+voice |
